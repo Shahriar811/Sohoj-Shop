@@ -59,7 +59,8 @@ const port = Number(process.env.PORT || 4173);
 const host = process.env.SOHOJ_HOST || "127.0.0.1";
 const server = createServer(async (req, res) => {
   try {
-    const origin = "http://" + (req.headers.host || host + ":" + port);
+    const protocol = process.env.SOHOJ_TRUST_PROXY === "1" && req.headers["x-forwarded-proto"] === "https" ? "https:" : "http:";
+    const origin = protocol + "//" + (req.headers.host || host + ":" + port);
     const init = { method: req.method, headers: req.headers };
     if (req.method !== "GET" && req.method !== "HEAD") {
       init.body = Readable.toWeb(req);

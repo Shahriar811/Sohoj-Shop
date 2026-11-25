@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: sohoj-shop
+    runtime: node
+    plan: free
+    repo: https://github.com/Shahriar811/Sohoj-Shop
+    branch: main
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/bootstrap
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: SOHOJ_HOST
+        value: 0.0.0.0
+      - key: SOHOJ_TRUST_PROXY
+        value: "1"

@@ -14,6 +14,14 @@ Open [localhost:4173](http://127.0.0.1:4173). The local SQLite database is creat
 
 `npm.cmd run build` creates the hosted worker in `dist/server/index.js`. The source migrations are in `drizzle/`.
 
+## Deploy from GitHub
+
+[Deploy Sohoj Shop to Render](https://render.com/deploy?repo=https://github.com/Shahriar811/Sohoj-Shop)
+
+Sign in to Render and review the included render.yaml to deploy the free demo service. Render provides the live URL after deployment finishes. The configuration selects Node.js, runs npm start, and enables HTTPS proxy support.
+
+Render's free filesystem is temporary. Orders, uploaded products and contact settings reset when the service restarts or redeploys. To retain SQLite data, use a paid service with a persistent disk mounted at /opt/render/project/src/.data. Hosted and localhost databases are independent.
+
 ## Demo accounts
 
 Use **Sign in** to choose any of these accounts or enter the credentials manually. All profiles, email addresses, passwords, and phone numbers below are demo fixtures.
