@@ -1,0 +1,90 @@
+[
+  {
+    "id": "shopper-1",
+    "name": "Nusrat Kabir",
+    "email": "nusrat.kabir783@sohoj.example",
+    "phone": "+880 0000-418776",
+    "password": "Sohoj-p9upv393vee!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-2",
+    "name": "Arif Hasan",
+    "email": "arif.hasan410@sohoj.example",
+    "phone": "+880 0000-531224",
+    "password": "Sohoj-79sF93k7GnJ!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-3",
+    "name": "Safa Rahman",
+    "email": "safa.rahman566@sohoj.example",
+    "phone": "+880 0000-725877",
+    "password": "Sohoj-Jk9Qhd67uvk!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-4",
+    "name": "Tanvir Alam",
+    "email": "tanvir.alam183@sohoj.example",
+    "phone": "+880 0000-414706",
+    "password": "Sohoj-6JhF2B3M3h9!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-5",
+    "name": "Meher Nabila",
+    "email": "meher.nabila163@sohoj.example",
+    "phone": "+880 0000-508932",
+    "password": "Sohoj-WvWTRdekTe3!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-6",
+    "name": "Rafi Ahmed",
+    "email": "rafi.ahmed673@sohoj.example",
+    "phone": "+880 0000-242014",
+    "password": "Sohoj-vzeGGJ6uMd9!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-7",
+    "name": "Anika Sultana",
+    "email": "anika.sultana373@sohoj.example",
+    "phone": "+880 0000-631873",
+    "password": "Sohoj-xsBRkQ7xuJk!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-8",
+    "name": "Hasib Chowdhury",
+    "email": "hasib.chowdhury733@sohoj.example",
+    "phone": "+880 0000-262731",
+    "password": "Sohoj-MQ6ep9vGs27!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-9",
+    "name": "Samira Islam",
+    "email": "samira.islam782@sohoj.example",
+    "phone": "+880 0000-720677",
+    "password": "Sohoj-eBLWQekQenn!",
+    "role": "shopper"
+  },
+  {
+    "id": "shopper-10",
+    "name": "Imran Hossain",
+    "email": "imran.hossain846@sohoj.example",
+    "phone": "+880 0000-531796",
+    "password": "Sohoj-Qu66RMe7vGs!",
+    "role": "shopper"
+  },
+  {
+    "id": "admin",
+    "name": "Sohoj Admin",
+    "email": "admin@sohoj.example",
+    "phone": "+880 0000-000000",
+    "password": "Sohoj-sFGGLeFLx2u!",
+    "role": "admin"
+  }
+]
