@@ -23,7 +23,7 @@ const seed = JSON.parse(await read("server/products.json", "utf8"));
 const worker = sections.join("\n\n") + [
   "\nconst assets = " + JSON.stringify(assets) + ";",
   "const api = createApi(" + JSON.stringify({ accounts, seed }) + ");",
-  "const handler = createHandler(api, path => Object.hasOwn(assets, path) ? Uint8Array.fromBase64(assets[path]) : null);",
+  "const handler = createHandler(api, path => Object.hasOwn(assets, path) ? Uint8Array.from(atob(assets[path]), character => character.charCodeAt(0)) : null);",
   "export default { fetch(request, env) { return handler(request, env.DB); } };",
   ""
 ].join("\n");
