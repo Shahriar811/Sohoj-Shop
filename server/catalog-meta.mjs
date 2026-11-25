@@ -19,4 +19,4 @@ export const paymentMethods = {
 
 export const shipping = 0;
 
-export const defaultSettings = { facebook: "", phone: "", latitude: "", longitude: "" };
+export const defaultSettings = { facebook: "", phone: "", location: "", latitude: "", longitude: "" };

@@ -74,7 +74,8 @@ async function getCatalog(db, seed, includeArchived = false) {
   const updates = await all(db, "SELECT id, data FROM products ORDER BY rowid");
   const merged = new Map(seed.map(item => [item.id, item]));
   for (const row of updates) merged.set(row.id, JSON.parse(row.data));
-  return Array.from(merged.values()).filter(item => includeArchived || !item.archived);
+  return Array.from(merged.values()).filter(item => includeArchived || !item.archived)
+    .map(item => ({ ...item, stockStatus: item.stockStatus || "in-stock" }));
 }
 
 async function getSettings(db) {
@@ -98,6 +99,10 @@ function productInput(body, categoryIds, previous) {
   const category = clean(body.category, 30);
   const price = Math.round(Number(body.price) * 100) / 100;
   const source = clean(body.source, 500);
+  const stockStatus = body.stockStatus ?? previous?.stockStatus ?? "in-stock";
+  if (!["in-stock", "limited", "unavailable"].includes(stockStatus)) {
+    throw new ApiError(400, "Choose a valid stock status.");
+  }
   const incoming = Array.isArray(body.images) ? body.images : [];
   const images = [...new Set(incoming)];
   if (!name || !brand || !description || !categoryIds.has(category) || !(price > 0 && price <= 50_000_000)) {
@@ -112,7 +117,7 @@ function productInput(body, categoryIds, previous) {
   }
   if (source && !httpsUrl(source)) throw new ApiError(400, "Enter an HTTPS source URL.");
   return {
-    id: previous?.id ?? crypto.randomUUID(), name, brand, category, price, description, images, source,
+    id: previous?.id ?? crypto.randomUUID(), name, brand, category, price, description, images, source, stockStatus,
     imageSources: images.map(image => previous?.imageSources?.[previous.images.indexOf(image)] || (httpsUrl(image) ? image : "")),
     sourceLabel: source && source === previous?.source ? previous.sourceLabel || "" : "",
     priceNote: price === previous?.price ? previous.priceNote || "" : "",
@@ -124,6 +129,7 @@ function settingsInput(body) {
   const facebook = clean(body.facebook, 500);
   const page = facebook && httpsUrl(facebook);
   const phone = clean(body.phone, 40).replace(/[\s()-]/g, "").replace(/^01(\d{9})$/, "+8801$1");
+  const location = clean(body.location, 180);
   const latitude = clean(body.latitude, 30);
   const longitude = clean(body.longitude, 30);
   if (facebook && (!page || !["facebook.com", "m.facebook.com", "www.facebook.com", "fb.com", "www.fb.com"].includes(page.hostname))) {
@@ -137,7 +143,7 @@ function settingsInput(body) {
       || Math.abs(Number(latitude)) > 90 || Math.abs(Number(longitude)) > 180)) {
     throw new ApiError(400, "Enter both Google Maps coordinates in decimal degrees.");
   }
-  return { facebook: page ? page.href : "", phone, latitude, longitude };
+  return { facebook: page ? page.href : "", phone, location, latitude, longitude };
 }
 
 async function placeOrder(request, db, account, seed) {
@@ -167,10 +173,14 @@ async function placeOrder(request, db, account, seed) {
       throw new ApiError(409, "An item changed or is unavailable. Review your cart and try again.");
     }
     used.add(id);
+    if (product.stockStatus === "unavailable") {
+      throw new ApiError(409, product.name + " is not available. Remove it from your cart to continue.");
+    }
     if (Number(price) !== product.price) {
       throw new ApiError(409, "A price changed. Review your cart before checking out again.");
     }
-    return { id, name: product.name, quantity, price: product.price };
+    const category = categories.find(category => category.id === product.category);
+    return { id, name: product.name, category: product.category, group: category.group, quantity, price: product.price };
   });
   const subtotal = items.reduce((sum, item) => sum + Math.round(item.price * 100) * item.quantity, 0) / 100;
   const id = "SS-" + crypto.randomUUID().replaceAll("-", "").slice(0, 16).toUpperCase();
@@ -210,6 +220,8 @@ export function createApi({ accounts, seed }) {
         }
         case "GET /api/demo-accounts":
           return json({ accounts });
+        case "GET /api/catalog":
+          return json({ products: await getCatalog(db, seed) });
         case "POST /api/login": {
           const { email, password } = await bodyOf(request);
           const member = accounts.find(item => item.email === clean(email).toLowerCase() && item.password === password);
@@ -229,8 +241,6 @@ export function createApi({ accounts, seed }) {
         throw new ApiError(403, "Sign in with the admin demo account to open this page.");
       }
       switch (route) {
-        case "GET /api/catalog":
-          return json({ products: await getCatalog(db, seed) });
         case "GET /api/orders": {
           const rows = await all(db, "SELECT data FROM orders WHERE account_id = ? ORDER BY created_at DESC", account.id);
           return json({ orders: rows.map(row => JSON.parse(row.data)) });

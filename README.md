@@ -1,6 +1,6 @@
 # Sohoj Shop
 
-Sohoj Shop is a Bangladesh demo store with 100 products across 10 electronics and lifestyle categories. The storefront uses Bangladeshi taka. Customers sign in to view product galleries, search and filter the catalog, place simulated orders, and download PDF order slips.
+Sohoj Shop is a Bangladesh demo store with 100 products across 10 electronics and lifestyle categories. The storefront uses Bangladeshi taka. Guests can view products, search and filter the catalog, and add items to their cart. Customers sign in at checkout to place simulated orders and download PDF order slips.
 
 ## Run locally
 
@@ -35,8 +35,9 @@ Use **Sign in** to choose any of these accounts or enter the credentials manuall
 ## Admin dashboard
 
 - **Orders** shows each customer, order time in Dhaka, ordered items, total, ranked products and PDF slips.
-- **Products** lets the admin add products, upload photos or paste image URLs, edit prices and descriptions, and archive products.
-- **Contact settings** accepts the shop’s Facebook URL, phone number and decimal latitude and longitude. The phone number powers both the click-to-call and WhatsApp links. Maps uses the coordinates to open the shop’s location.
+- **Statistics** shows pie charts for categories and product types, bar charts for best-selling products and unit price ranges, and a line graph for monthly sales. Inspect values with a pointer, touch or keyboard. Date filters use Dhaka time. Historical order prices drive the figures, and new orders record the product category at checkout.
+- **Products** lets the admin add products, upload photos or paste image URLs, edit prices and descriptions, and archive products. Set stock to In stock, Limited stock or Not available. Existing products default to In stock. Unavailable products remain visible with a red badge and cannot be ordered.
+- **Contact settings** accepts the shop’s Facebook URL, phone number and location name or address. The phone number powers the click-to-call and WhatsApp links. Google Maps uses the name or address by default. You can enter decimal latitude and longitude to point to a specific spot.
 
 ## Catalog sources
 

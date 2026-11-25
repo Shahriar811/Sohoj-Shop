@@ -20,7 +20,7 @@ export function assetResponse(request, pathname, asset) {
     headers: {
       ...security,
       "Content-Type": mimeTypes[pathname.slice(pathname.lastIndexOf("."))] || "application/octet-stream",
-      "Cache-Control": pathname.startsWith("/assets/") ? "public, max-age=86400" : "no-cache"
+      "Cache-Control": pathname.startsWith("/assets/") && !pathname.endsWith(".js") ? "public, max-age=86400" : "no-cache"
     }
   });
 }
