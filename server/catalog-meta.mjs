@@ -19,4 +19,10 @@ export const paymentMethods = {
 
 export const shipping = 0;
 
-export const defaultSettings = { facebook: "", phone: "", location: "", latitude: "", longitude: "" };
+export const defaultSettings = {
+  facebook: "https://www.facebook.com/Tonmoy.sid",
+  phone: "+8801745221179",
+  location: "Jamuna Future Park, Dhaka",
+  latitude: "",
+  longitude: "",
+};
