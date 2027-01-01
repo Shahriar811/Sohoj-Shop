@@ -75,7 +75,10 @@ async function getCatalog(db, seed, includeArchived = false) {
   const merged = new Map(seed.map(item => [item.id, item]));
   for (const row of updates) merged.set(row.id, JSON.parse(row.data));
   return Array.from(merged.values()).filter(item => includeArchived || !item.archived)
-    .map(item => ({ ...item, stockStatus: item.stockStatus || "in-stock" }));
+    .map(({ source, sourceLabel, priceNote, imageSources, ...item }) => ({
+      ...item,
+      stockStatus: item.stockStatus || "in-stock"
+    }));
 }
 
 async function getSettings(db) {
@@ -98,7 +101,6 @@ function productInput(body, categoryIds, previous) {
   const description = clean(body.description, 1100);
   const category = clean(body.category, 30);
   const price = Math.round(Number(body.price) * 100) / 100;
-  const source = clean(body.source, 500);
   const stockStatus = body.stockStatus ?? previous?.stockStatus ?? "in-stock";
   if (!["in-stock", "limited", "unavailable"].includes(stockStatus)) {
     throw new ApiError(400, "Choose a valid stock status.");
@@ -115,12 +117,8 @@ function productInput(body, categoryIds, previous) {
   if (images.length < 1 || images.length > 8 || !images.every(allowedImage)) {
     throw new ApiError(400, "Add between one and eight valid product photos.");
   }
-  if (source && !httpsUrl(source)) throw new ApiError(400, "Enter an HTTPS source URL.");
   return {
-    id: previous?.id ?? crypto.randomUUID(), name, brand, category, price, description, images, source, stockStatus,
-    imageSources: images.map(image => previous?.imageSources?.[previous.images.indexOf(image)] || (httpsUrl(image) ? image : "")),
-    sourceLabel: source && source === previous?.source ? previous.sourceLabel || "" : "",
-    priceNote: price === previous?.price ? previous.priceNote || "" : "",
+    id: previous?.id ?? crypto.randomUUID(), name, brand, category, price, description, images, stockStatus,
     featured: Boolean(body.featured), archived: Boolean(body.archived)
   };
 }

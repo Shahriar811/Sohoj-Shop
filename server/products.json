@@ -4,20 +4,13 @@
     "name": "Samsung Galaxy S26 Ultra",
     "brand": "Samsung",
     "category": "smartphones",
-    "price": 196899.0,
-    "description": "Display: 6.9\" Dynamic LTPO AMOLED 2X, 120Hz, HDR10+. Processor: Snapdragon 8 Elite Gen 5 (3 nm). Camera: Quad 200+10+50+50MP on Rear, 12MP Selfie. Features: Under Display Fingerprint, 60W Fast Charging, IP68. View More Info.",
-    "source": "https://www.startech.com.bd/samsung-galaxy-s26-ultra",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 196899,
+    "description": "Display: 6.9\" Dynamic LTPO AMOLED 2X, 120Hz, HDR10+. Processor: Snapdragon 8 Elite Gen 5 (3 nm). Camera: Quad 200+10+50+50MP on Rear, 12MP Selfie. Features: Under Display Fingerprint, 60W Fast Charging, IP68.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/smartphones/samsung-galaxy-s26-ultra-1.webp",
       "/assets/products/smartphones/samsung-galaxy-s26-ultra-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/samsung/galaxy-s26-ultra/galaxy-s26-ultra-black-official-04-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/mobile/samsung/galaxy-s26-ultra/galaxy-s26-ultra-coblat-violet-official-03-500x500.webp"
     ]
   },
   {
@@ -25,20 +18,13 @@
     "name": "iPhone 17 Pro",
     "brand": "Apple",
     "category": "smartphones",
-    "price": 194500.0,
-    "description": "Display: 6.3\" LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision. Processor: A19 Pro Chip (3nm), 6-core CPU, 6-Core GPU, 16-core Neural Engine. Camera: Triple 48MP + 48MP + 48MP on Back, 18MP on Front. Features: Camera Control Button, Action Button, Face ID, USB Type-C, IP68. View More Info.",
-    "source": "https://www.startech.com.bd/iphone-17-pro",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 194500,
+    "description": "Display: 6.3\" LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision. Processor: A19 Pro Chip (3nm), 6-core CPU, 6-Core GPU, 16-core Neural Engine. Camera: Triple 48MP + 48MP + 48MP on Back, 18MP on Front. Features: Camera Control Button, Action Button, Face ID, USB Type-C, IP68.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/smartphones/iphone-17-pro-1.webp",
       "/assets/products/smartphones/iphone-17-pro-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/apple/iphone-17-pro/iphone-17-pro-silver-official-01-500x500.webp",
-      "https://www.startech.com.bd/image/catalog/mobile/apple/iphone-17-pro/iphone-17-pro-07.webp"
     ]
   },
   {
@@ -46,20 +32,13 @@
     "name": "iPhone 17",
     "brand": "Apple",
     "category": "smartphones",
-    "price": 150000.0,
-    "description": "Display: 6.3\" LTPO Super Retina XDR OLED, 120Hz, HDR10. Processor: A19 Chip (3nm), 6-core CPU, 5-core GPU, 16-core Neural Engine. Camera: Dual 48MP + 48MP on Back, 18MP on Front. Features: Camera Control Button, Action Button, Face ID, USB Type-C, IP68. View More Info.",
-    "source": "https://www.startech.com.bd/iphone-17",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 150000,
+    "description": "Display: 6.3\" LTPO Super Retina XDR OLED, 120Hz, HDR10. Processor: A19 Chip (3nm), 6-core CPU, 5-core GPU, 16-core Neural Engine. Camera: Dual 48MP + 48MP on Back, 18MP on Front. Features: Camera Control Button, Action Button, Face ID, USB Type-C, IP68.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/smartphones/iphone-17-1.webp",
       "/assets/products/smartphones/iphone-17-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/apple/iphone-17/iphone-17-mist-blue-official-03-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/mobile/apple/iphone-17/iphone-17-black-official-05-500x500.webp"
     ]
   },
   {
@@ -67,20 +46,13 @@
     "name": "Samsung Galaxy S26",
     "brand": "Samsung",
     "category": "smartphones",
-    "price": 128599.0,
-    "description": "Display: 6.3\" Dynamic LTPO AMOLED 2X, 120Hz, HDR10+. Processor: Snapdragon 8 Elite Gen 5 (3 nm). Camera: Triple 50+10+12 on Rear, 12MP Selfie. Features: Under Display Fingerprint, 25W Fast Charging, IP68. View More Info.",
-    "source": "https://www.startech.com.bd/samsung-galaxy-s26",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 128599,
+    "description": "Display: 6.3\" Dynamic LTPO AMOLED 2X, 120Hz, HDR10+. Processor: Snapdragon 8 Elite Gen 5 (3 nm). Camera: Triple 50+10+12 on Rear, 12MP Selfie. Features: Under Display Fingerprint, 25W Fast Charging, IP68.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/smartphones/samsung-galaxy-s26-1.webp",
       "/assets/products/smartphones/samsung-galaxy-s26-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/samsung/galaxy-s26/samsung-galaxy-s26-cobalt-violet-official-03-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/mobile/samsung/galaxy-s26/samsung-galaxy-s26-sky-blue-official-04-500x500.webp"
     ]
   },
   {
@@ -88,20 +60,13 @@
     "name": "HONOR 600 Pro",
     "brand": "HONOR",
     "category": "smartphones",
-    "price": 95800.0,
-    "description": "Display: 6.57\" AMOLED FHD+, 120Hz, HDR Vivid, 8000nits (peak). Processor: Qualcomm Snapdragon 8 Elite (3 nm). Camera: Triple 200+50+12MP on Rear, 50MP on Selfie. Features: Fingerprint (under-display), 7000mAh Battery, 80W Fast Charging. View More Info.",
-    "source": "https://www.startech.com.bd/honor-600-pro",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 95800,
+    "description": "Display: 6.57\" AMOLED FHD+, 120Hz, HDR Vivid, 8000nits (peak). Processor: Qualcomm Snapdragon 8 Elite (3 nm). Camera: Triple 200+50+12MP on Rear, 50MP on Selfie. Features: Fingerprint (under-display), 7000mAh Battery, 80W Fast Charging.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/smartphones/honor-600-pro-1.webp",
       "/assets/products/smartphones/honor-600-pro-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/honor/honor-600-pro/honor-600-pro-black-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/mobile/honor/honor-600-pro/honor-600-pro-black-official-01-500x500.webp"
     ]
   },
   {
@@ -109,20 +74,13 @@
     "name": "Samsung Galaxy S25 FE",
     "brand": "Samsung",
     "category": "smartphones",
-    "price": 94300.0,
-    "description": "Display: 6.7\" Dynamic LTPO AMOLED 2X, 120Hz, HDR10+. Processor: Exynos 2400 (4 nm). Camera: Triple 50+8+12MP on Rear, 12MP on Front. Features: IP68, Display Fingerprint, 45W Fast Charging. View More Info.",
-    "source": "https://www.startech.com.bd/samsung-galaxy-s25-fe",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 94300,
+    "description": "Display: 6.7\" Dynamic LTPO AMOLED 2X, 120Hz, HDR10+. Processor: Exynos 2400 (4 nm). Camera: Triple 50+8+12MP on Rear, 12MP on Front. Features: IP68, Display Fingerprint, 45W Fast Charging.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/smartphones/samsung-galaxy-s25-fe-1.webp",
       "/assets/products/smartphones/samsung-galaxy-s25-fe-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/samsung/galaxy-s25-fe/galaxy-s25-fe-jet-black-official-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/mobile/samsung/galaxy-s25-fe/galaxy-s25-fe-navy-official-03-500x500.webp"
     ]
   },
   {
@@ -130,20 +88,13 @@
     "name": "Redmi 17 4G",
     "brand": "XIAOMI",
     "category": "smartphones",
-    "price": 23999.0,
-    "description": "Display: 6.9\" HD+, IPS LCD, 120Hz. Processor: Mediatek Helio G91 Ultra (12 nm). Camera: Dual 50MP+Auxiliary lens on Rear, 8MP on Front. Features: IP65, Side-Fingerprint, 7500mAh Battery, 45W Fast Charging. View More Info.",
-    "source": "https://www.startech.com.bd/redmi-17",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 23999,
+    "description": "Display: 6.9\" HD+, IPS LCD, 120Hz. Processor: Mediatek Helio G91 Ultra (12 nm). Camera: Dual 50MP+Auxiliary lens on Rear, 8MP on Front. Features: IP65, Side-Fingerprint, 7500mAh Battery, 45W Fast Charging.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/smartphones/redmi-17-1.webp",
       "/assets/products/smartphones/redmi-17-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/xiaomi/redmi-17/redmi-17-green-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/mobile/xiaomi/redmi-17/redmi-17-blue-01-500x500.webp"
     ]
   },
   {
@@ -151,20 +102,13 @@
     "name": "ZTE nubia A36",
     "brand": "ZTE",
     "category": "smartphones",
-    "price": 14999.0,
-    "description": "Display: 6.75 inches HD+ 90Hz IPS LCD Display. Processor: Unisoc T7200 (12 nm). Camera: Dual 13 on Rear, 5 MP on Front. Features: 5000mAh Battery, Type-C Charging. View More Info.",
-    "source": "https://www.startech.com.bd/zte-nubia-a36",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 14999,
+    "description": "Display: 6.75 inches HD+ 90Hz IPS LCD Display. Processor: Unisoc T7200 (12 nm). Camera: Dual 13 on Rear, 5 MP on Front. Features: 5000mAh Battery, Type-C Charging.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/smartphones/zte-nubia-a36-1.webp",
       "/assets/products/smartphones/zte-nubia-a36-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/zte/blade-a36/nubia-a36-green-official-02-500x500.webp",
-      "https://www.mobiledokan.com/media/zte-nubia-a36-power-button-side-image.webp"
     ]
   },
   {
@@ -172,20 +116,13 @@
     "name": "Samsung Galaxy A07",
     "brand": "Samsung",
     "category": "smartphones",
-    "price": 22499.0,
-    "description": "Display: 6.7\" HD+ PLS LCD Display. Processor: Mediatek Helio G99 (6 nm). Camera: Dual 50+2 MP on Rear, 8MP Selfie. Features: Fingerprint (side-mounted), 25W Fast Charging. View More Info.",
-    "source": "https://www.startech.com.bd/samsung-galaxy-a07",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 22499,
+    "description": "Display: 6.7\" HD+ PLS LCD Display. Processor: Mediatek Helio G99 (6 nm). Camera: Dual 50+2 MP on Rear, 8MP Selfie. Features: Fingerprint (side-mounted), 25W Fast Charging.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/smartphones/samsung-galaxy-a07-1.webp",
       "/assets/products/smartphones/samsung-galaxy-a07-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/samsung/galaxy-a07/galaxy-a07-green-official-03-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/mobile/samsung/galaxy-a07/galaxy-a07-black-official-02-500x500.webp"
     ]
   },
   {
@@ -193,20 +130,13 @@
     "name": "HONOR X5c",
     "brand": "HONOR",
     "category": "smartphones",
-    "price": 17999.0,
-    "description": "Display: 6.74\" TFT LCD. Processor: Mediatek Helio G81. Camera: 13 MP, f/2.2 on Rear, 5MP f/2.2 Selfie. Features: Fingerprint (side-mounted), Magic OS 9, 5260mAh. View More Info.",
-    "source": "https://www.startech.com.bd/honor-x5c",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 17999,
+    "description": "Display: 6.74\" TFT LCD. Processor: Mediatek Helio G81. Camera: 13 MP, f/2.2 on Rear, 5MP f/2.2 Selfie. Features: Fingerprint (side-mounted), Magic OS 9, 5260mAh.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/smartphones/honor-x5c-1.webp",
       "/assets/products/smartphones/honor-x5c-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/mobile/honor/x5c/x5c-midnight-black-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/mobile/honor/x5c/x5c-ocean-cyan-500x500.webp"
     ]
   },
   {
@@ -214,20 +144,13 @@
     "name": "ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition Graphics Card",
     "brand": "Asus",
     "category": "graphics-cards",
-    "price": 1250000.0,
-    "description": "MPN: ROG-ASTRAL-RTX5090-O32G-GAMING. Engine Clock: 2580 MHz (Boost Clock), 2610 MHz(OC Mode). Memory: 32GB GDDR7; Speed: 28 Gbps. CUDA Core: 21760: AI Performance: 3593 TOPs. Output: 2x HDMI 2.1b, 3x DisplayPort 2.1aisplayPort 2.1a. View More Info.",
-    "source": "https://www.startech.com.bd/asus-rog-astral-geforce-rtx-5090-32gb-oc-edition-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 1250000,
+    "description": "MPN: ROG-ASTRAL-RTX5090-O32G-GAMING. Engine Clock: 2580 MHz (Boost Clock), 2610 MHz(OC Mode). Memory: 32GB GDDR7; Speed: 28 Gbps. CUDA Core: 21760: AI Performance: 3593 TOPs. Output: 2x HDMI 2.1b, 3x DisplayPort 2.1aisplayPort 2.1a.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/asus-rog-astral-geforce-rtx-5090-32gb-oc-edition-graphics-card-1.webp",
       "/assets/products/graphics-cards/asus-rog-astral-geforce-rtx-5090-32gb-oc-edition-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/asus/rog-astral-geforce-rtx-5090-oc/rog-astral-geforce-rtx-5090-oc-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/asus/rog-astral-geforce-rtx-5090-oc/rog-astral-geforce-rtx-5090-oc-02-500x500.webp"
     ]
   },
   {
@@ -235,20 +158,13 @@
     "name": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE OC 8G GDDR7 Graphics Card",
     "brand": "GIGABYTE",
     "category": "graphics-cards",
-    "price": 82500.0,
-    "description": "MPN: GV-N506TWF2OC-8GD. Video Memory: 8GB GDDR7, PCI Express 5.0. CUDA Cores: 4608 Units, Memory Speed: 28 Gbps. Core Clocks: 2587 MHz. Display Outputs: 3 x DisplayPort 2.1b, 1 x HDMI. View More Info.",
-    "source": "https://www.startech.com.bd/gigabyte-rtx-5060-ti-windforce-oc-8g-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 82500,
+    "description": "MPN: GV-N506TWF2OC-8GD. Video Memory: 8GB GDDR7, PCI Express 5.0. CUDA Cores: 4608 Units, Memory Speed: 28 Gbps. Core Clocks: 2587 MHz. Display Outputs: 3 x DisplayPort 2.1b, 1 x HDMI.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/gigabyte-rtx-5060-ti-windforce-oc-8g-graphics-card-1.webp",
       "/assets/products/graphics-cards/gigabyte-rtx-5060-ti-windforce-oc-8g-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/gigabyte/rtx-5060-ti-windforce-oc-8g/rtx-5060-ti-windforce-oc-8g-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/gigabyte/rtx-5060-ti-windforce-oc-8g/rtx-5060-ti-windforce-oc-8g-02-500x500.webp"
     ]
   },
   {
@@ -256,20 +172,13 @@
     "name": "PowerColor Hellhound AMD Radeon RX 9060 XT 16GB GDDR6 Graphics Card",
     "brand": "PowerColor",
     "category": "graphics-cards",
-    "price": 85999.0,
-    "description": "MPN: RX9060XT 16G-L/OC. Engine Clock: Up to 2740 MHz (Game) / 3310 MHz (Boost). Memory Speed: 20 Gbps, Memory Interface: 128-bit. Stream Processors: 2048 Units, AMD RDNA 4 Architecture. Output Ports: 1 x HDMI 2.1b, 2 x DisplayPort 2.1a. View More Info.",
-    "source": "https://www.startech.com.bd/powercolor-hellhound-amd-radeon-rx-9060-xt-16gb-gddr6-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 85999,
+    "description": "MPN: RX9060XT 16G-L/OC. Engine Clock: Up to 2740 MHz (Game) / 3310 MHz (Boost). Memory Speed: 20 Gbps, Memory Interface: 128-bit. Stream Processors: 2048 Units, AMD RDNA 4 Architecture. Output Ports: 1 x HDMI 2.1b, 2 x DisplayPort 2.1a.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/powercolor-hellhound-amd-radeon-rx-9060-xt-16gb-gddr6-graphics-card-1.webp",
       "/assets/products/graphics-cards/powercolor-hellhound-amd-radeon-rx-9060-xt-16gb-gddr6-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/powercolor/hellhound-amd-radeon-rx-9060-xt-16gb-gddr6/hellhound-amd-radeon-rx-9060-xt-16gb-gddr6-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/powercolor/hellhound-amd-radeon-rx-9060-xt-16gb-gddr6/hellhound-amd-radeon-rx-9060-xt-16gb-gddr6-02-500x500.webp"
     ]
   },
   {
@@ -277,20 +186,13 @@
     "name": "PNY GeForce RTX 5050 8GB Dual Fan GDDR6 Graphics Card",
     "brand": "PNY",
     "category": "graphics-cards",
-    "price": 54000.0,
-    "description": "MPN: VCG50508DFXPB1. Video Memory: 8GB GDDR6, PCI Express 5.0 x8. Clock Speed: 2317 MHz, Boost Clock: 2572 MHz. CUDA Cores: 2560, Memory Speed: 20 Gbps. Display Outputs: 3 x DisplayPort 2.1b, 1 x HDMI 2.1b. View More Info.",
-    "source": "https://www.startech.com.bd/pny-geforce-rtx-5050-8gb-dual-fan-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 54000,
+    "description": "MPN: VCG50508DFXPB1. Video Memory: 8GB GDDR6, PCI Express 5.0 x8. Clock Speed: 2317 MHz, Boost Clock: 2572 MHz. CUDA Cores: 2560, Memory Speed: 20 Gbps. Display Outputs: 3 x DisplayPort 2.1b, 1 x HDMI 2.1b.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/pny-geforce-rtx-5050-8gb-dual-fan-graphics-card-1.webp",
       "/assets/products/graphics-cards/pny-geforce-rtx-5050-8gb-dual-fan-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/pny/rtx-5050-8gb-dual-fan/rtx-5050-8gb-dual-fan-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/pny/rtx-5050-8gb-dual-fan/rtx-5050-8gb-dual-fan-02-500x500.webp"
     ]
   },
   {
@@ -298,20 +200,13 @@
     "name": "GIGABYTE GeForce RTX 3060 WINDFORCE OC 12GB GDDR6 Graphics Card",
     "brand": "GIGABYTE",
     "category": "graphics-cards",
-    "price": 59000.0,
-    "description": "MPN: GV-N3060WF2OC-12GD. Core Clock: 1792 MHz (Reference Card: 1777 MHz). CUDA Cores: 3584. Memory Clock: 15000 MHz. Output: DisplayPort 1.4a x2, HDMI 2.1 x2. View More Info.",
-    "source": "https://www.startech.com.bd/gigabyte-geforce-rtx-3060-windforce-oc-12g-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 59000,
+    "description": "MPN: GV-N3060WF2OC-12GD. Core Clock: 1792 MHz (Reference Card: 1777 MHz). CUDA Cores: 3584. Memory Clock: 15000 MHz. Output: DisplayPort 1.4a x2, HDMI 2.1 x2.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/gigabyte-geforce-rtx-3060-windforce-oc-12g-graphics-card-1.webp",
       "/assets/products/graphics-cards/gigabyte-geforce-rtx-3060-windforce-oc-12g-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/gigabyte/geforce-rtx-3060-windforce-oc-12g/geforce-rtx-3060-windforce-oc-12g-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/gigabyte/geforce-rtx-3060-windforce-oc-12g/geforce-rtx-3060-windforce-oc-12g-02-500x500.webp"
     ]
   },
   {
@@ -319,20 +214,13 @@
     "name": "ARKTEK GeForce RTX 2070 SUPER 8GB GDDR6 Graphics Card",
     "brand": "ARKTEK",
     "category": "graphics-cards",
-    "price": 46900.0,
-    "description": "Engine Clock:  1605 ~ 1770 MHz. Stream Processors: 2560SP. Memory Clock: 14Gbps. Display Outputs: 1 x HDMI, 3x Display Port. View More Info.",
-    "source": "https://www.startech.com.bd/arktek-geforce-rtx-2070-super-8gb-gpu",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 46900,
+    "description": "Engine Clock:  1605 ~ 1770 MHz. Stream Processors: 2560SP. Memory Clock: 14Gbps. Display Outputs: 1 x HDMI, 3x Display Port.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/arktek-geforce-rtx-2070-super-8gb-gpu-1.webp",
       "/assets/products/graphics-cards/arktek-geforce-rtx-2070-super-8gb-gpu-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/arktek/geforce-rtx-2070-super-8gb/geforce-rtx-2070-super-8gb-03-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/arktek/geforce-rtx-2070-super-8gb/geforce-rtx-2070-super-8gb-01-500x500.webp"
     ]
   },
   {
@@ -340,20 +228,13 @@
     "name": "PowerColor Reaper AMD Radeon RX 9050 8GB GDDR6 Graphics Card",
     "brand": "PowerColor",
     "category": "graphics-cards",
-    "price": 45700.0,
-    "description": "MPN: RX9050 8G-A. Engine Clock: Up to 1920MHz (Game) / 2600MHz (Boost). Memory Speed: 18.0 Gbps, Memory Interface: 128-bit. Stream Processors: 1024 Units, AMD RDNA 4 Architecture. Output Ports: 1 x HDMI 2.1b，2 x DisplayPort 2.1a. View More Info.",
-    "source": "https://www.startech.com.bd/powercolor-reaper-amd-radeon-rx-9050-8gb-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 45700,
+    "description": "MPN: RX9050 8G-A. Engine Clock: Up to 1920MHz (Game) / 2600MHz (Boost). Memory Speed: 18.0 Gbps, Memory Interface: 128-bit. Stream Processors: 1024 Units, AMD RDNA 4 Architecture. Output Ports: 1 x HDMI 2.1b，2 x DisplayPort 2.1a.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/powercolor-reaper-amd-radeon-rx-9050-8gb-graphics-card-1.webp",
       "/assets/products/graphics-cards/powercolor-reaper-amd-radeon-rx-9050-8gb-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/powercolor/reaper-amd-radeon-rx-9050/reaper-amd-radeon-rx-9050-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/powercolor/reaper-amd-radeon-rx-9050/reaper-amd-radeon-rx-9050-02-500x500.webp"
     ]
   },
   {
@@ -361,20 +242,13 @@
     "name": "GIGABYTE GeForce RTX 3050 WINDFORCE OC V2 6GB GDDR6 Graphics Card",
     "brand": "GIGABYTE",
     "category": "graphics-cards",
-    "price": 46000.0,
-    "description": "MPN: GV-N3050WF2OCV2-6GD. Video Memory: 6GB GDDR6, PCI Express 4.0. CUDA Cores: 2304 Units, Memory Clock: 14000 MHz. Core Clocks: 1477 MHz (Reference Card: 1470 MHz). Display Outputs: 2x DisplayPort 1.4a, 2 x HDMI 2.1. View More Info.",
-    "source": "https://www.startech.com.bd/gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 46000,
+    "description": "MPN: GV-N3050WF2OCV2-6GD. Video Memory: 6GB GDDR6, PCI Express 4.0. CUDA Cores: 2304 Units, Memory Clock: 14000 MHz. Core Clocks: 1477 MHz (Reference Card: 1470 MHz). Display Outputs: 2x DisplayPort 1.4a, 2 x HDMI 2.1.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-graphics-card-1.webp",
       "/assets/products/graphics-cards/gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/gigabyte/rtx-3050-windforce-oc-v2-6gb/rtx-3050-windforce-oc-v2-6gb-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/gigabyte/rtx-3050-windforce-oc-v2-6gb/rtx-3050-windforce-oc-v2-6gb-02-500x500.webp"
     ]
   },
   {
@@ -382,20 +256,13 @@
     "name": "PELADN GeForce KaiTian GT 730 4GB GDDR3 Graphics Card",
     "brand": "PELADN",
     "category": "graphics-cards",
-    "price": 5999.0,
-    "description": "Video Memory: 4GB GDDR3. CUDA Cores: 192. Memory Clock Speed: 902 MHz. Memory Frequency: 1300 MHz. View More Info.",
-    "source": "https://www.startech.com.bd/peladn-geforce-kaitian-gt-730-4gd3-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 5999,
+    "description": "Video Memory: 4GB GDDR3. CUDA Cores: 192. Memory Clock Speed: 902 MHz. Memory Frequency: 1300 MHz.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/peladn-geforce-kaitian-gt-730-4gd3-graphics-card-1.webp",
       "/assets/products/graphics-cards/peladn-geforce-kaitian-gt-730-4gd3-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/peladn/geforce-kaitian-gt-730/geforce-kaitian-gt-730-3-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/peladn/geforce-kaitian-gt-730/geforce-kaitian-gt-730-2-500x500.webp"
     ]
   },
   {
@@ -403,20 +270,13 @@
     "name": "OCPC GeForce GT 730 4GB DDR3 Graphics Card",
     "brand": "OCPC",
     "category": "graphics-cards",
-    "price": 8100.0,
-    "description": "MPN: OCVNGT730G4. Boost Clock: 700 MHz, Base Clock: 700 MHz. CUDA cores: 384, Memory Interface: 128-bit. Width: Single Slot. Outputs: 1x HDMI, 1x DVI, 1x VGA. View More Info.",
-    "source": "https://www.startech.com.bd/ocpc-geforce-gt-730-4gb-graphics-card",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 8100,
+    "description": "MPN: OCVNGT730G4. Boost Clock: 700 MHz, Base Clock: 700 MHz. CUDA cores: 384, Memory Interface: 128-bit. Width: Single Slot. Outputs: 1x HDMI, 1x DVI, 1x VGA.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/graphics-cards/ocpc-geforce-gt-730-4gb-graphics-card-1.webp",
       "/assets/products/graphics-cards/ocpc-geforce-gt-730-4gb-graphics-card-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/ocpc/gt-730/gt-730-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/graphics-card/ocpc/gt-730/gt-730-02-500x500.webp"
     ]
   },
   {
@@ -424,20 +284,13 @@
     "name": "Apple AirPods Pro 3",
     "brand": "Apple",
     "category": "tws",
-    "price": 26400.0,
-    "description": "Three-Dimensional Audio, Live Translation, Voice Isolation. Active Noise Cancellation, New Ultra-Low-Noise Microphones. Skin-Detect Sensor, Heart Rate Sensor, Hearing Aid Capability. Apple H2 headphone chip, IP57 Dust, sweat, and water resistant. View More Info.",
-    "source": "https://www.startech.com.bd/apple-airpods-pro-3",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 26400,
+    "description": "Three-Dimensional Audio, Live Translation, Voice Isolation. Active Noise Cancellation, New Ultra-Low-Noise Microphones. Skin-Detect Sensor, Heart Rate Sensor, Hearing Aid Capability. Apple H2 headphone chip, IP57 Dust, sweat, and water resistant.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/tws/apple-airpods-pro-3-1.webp",
       "/assets/products/tws/apple-airpods-pro-3-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/apple/airpods-pro-3/airpods-pro-3-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/apple/airpods-pro-3/airpods-pro-3-01-1200x630.webp"
     ]
   },
   {
@@ -445,20 +298,13 @@
     "name": "Sony WF-1000XM5",
     "brand": "Sony",
     "category": "tws",
-    "price": 21900.0,
-    "description": "Driver: 8.4 mm Dynamic. Playtime: Maximum 12 hours. Connectivity: Bluetooth 5.3. AI Noise Cancellation. View More Info.",
-    "source": "https://www.startech.com.bd/sony-wf-1000xm5-true-wireless-earbuds",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 21900,
+    "description": "Driver: 8.4 mm Dynamic. Playtime: Maximum 12 hours. Connectivity: Bluetooth 5.3. AI Noise Cancellation.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/tws/sony-wf-1000xm5-true-wireless-earbuds-1.webp",
       "/assets/products/tws/sony-wf-1000xm5-true-wireless-earbuds-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/sony/wf-1000xm5/wf-1000xm5-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/sony/wf-1000xm5/wf-1000xm5-02-500x500.webp"
     ]
   },
   {
@@ -466,20 +312,13 @@
     "name": "JBL Tour Pro 3",
     "brand": "JBL",
     "category": "tws",
-    "price": 29400.0,
-    "description": "Driver size: 10.2 mm Dynamic Dual Driver. Active Noise Cancelling with Smart Ambient. 6 Microphones,  Pure Bass Sound. IP55 Rating,, Multi-point Connection. View More Info.",
-    "source": "https://www.startech.com.bd/jbl-tour-pro-3",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 29400,
+    "description": "Driver size: 10.2 mm Dynamic Dual Driver. Active Noise Cancelling with Smart Ambient. 6 Microphones,  Pure Bass Sound. IP55 Rating,, Multi-point Connection.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/tws/jbl-tour-pro-3-1.webp",
       "/assets/products/tws/jbl-tour-pro-3-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/jbl/tour-pro-3/tour-pro-3-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/jbl/tour-pro-3/tour-pro-3-04-500x500.webp"
     ]
   },
   {
@@ -487,20 +326,13 @@
     "name": "Anker Soundcore Liberty 5 Pro Max",
     "brand": "Anker",
     "category": "tws",
-    "price": 23450.0,
-    "description": "Driver Size: 9.2mm Wool-Paper Diaphragm. 8 Mics + 2 VPUs + Al Large Model,10 Sensors,. Playtime: ANC On 6.5H (Buds) / 28H (With Case). Adaptive ANC 4.0,Thus AI Chip, Al Note-Taker, 1.78'' AMOLED Display. View More Info.",
-    "source": "https://www.startech.com.bd/anker-soundcore-liberty-5-pro-max-earbuds",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 23450,
+    "description": "Driver Size: 9.2mm Wool-Paper Diaphragm. 8 Mics + 2 VPUs + Al Large Model,10 Sensors,. Playtime: ANC On 6.5H (Buds) / 28H (With Case). Adaptive ANC 4.0,Thus AI Chip, Al Note-Taker, 1.78'' AMOLED Display.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/tws/anker-soundcore-liberty-5-pro-max-earbuds-1.webp",
       "/assets/products/tws/anker-soundcore-liberty-5-pro-max-earbuds-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/anker/soundcore-liberty-5-pro-max/soundcore-liberty-5-pro-max-midnight-black-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/anker/soundcore-liberty-5-pro-max/soundcore-liberty-5-pro-max-titanium-gold-500x500.webp"
     ]
   },
   {
@@ -508,20 +340,13 @@
     "name": "Sony LinkBuds Clip WF-LC900 Earbuds",
     "brand": "Sony",
     "category": "tws",
-    "price": 22900.0,
-    "description": "MPN: WF-LC900. Driver Unit: 10.0 mm. Bluetooth:  5.3, Design: Open Ring Design. Battery Life: Up to 9 hours(Buds). AI-Powered, Multipoint Connection, IPX4, 3 Listening Modes. View More Info.",
-    "source": "https://www.startech.com.bd/sony-linkbuds-clip-wf-lc900",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 22900,
+    "description": "MPN: WF-LC900. Driver Unit: 10.0 mm. Bluetooth:  5.3, Design: Open Ring Design. Battery Life: Up to 9 hours(Buds). AI-Powered, Multipoint Connection, IPX4, 3 Listening Modes.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/tws/sony-linkbuds-clip-wf-lc900-1.webp",
       "/assets/products/tws/sony-linkbuds-clip-wf-lc900-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/sony/linkbuds-clip/linkbuds-clip-black-06-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/sony/linkbuds-clip/linkbuds-clip-black-02-500x500.webp"
     ]
   },
   {
@@ -529,20 +354,13 @@
     "name": "Sony WF-1000XM6",
     "brand": "Sony",
     "category": "tws",
-    "price": 40950.0,
-    "description": "Driver Unit: 8.4 mm. Bluetooth:  5.3, Wireless Charging. Battery Life: 8 hours( Noise Canceling Off). Supported Audio Format(s): SBC, AAC, LDAC, LC3. View More Info.",
-    "source": "https://www.startech.com.bd/sony-wf-1000xm6-earbuds",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 40950,
+    "description": "Driver Unit: 8.4 mm. Bluetooth:  5.3, Wireless Charging. Battery Life: 8 hours( Noise Canceling Off). Supported Audio Format(s): SBC, AAC, LDAC, LC3.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/tws/sony-wf-1000xm6-earbuds-1.webp",
       "/assets/products/tws/sony-wf-1000xm6-earbuds-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/sony/wf-1000xm6/wf-1000xm6-black-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/sony/wf-1000xm6/wf-1000xm6-white-01-500x500.webp"
     ]
   },
   {
@@ -550,20 +368,13 @@
     "name": "CHARG BASS TWS Earbuds",
     "brand": "Charg",
     "category": "tws",
-    "price": 690.0,
-    "description": "Driver: 13mm BASS Drive. Bluetooth Version 5.3. 22-Hour Marathon Battery Life. Magic Touch, Type-C Charging. View More Info.",
-    "source": "https://www.startech.com.bd/charg-bass-earbuds",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 690,
+    "description": "Driver: 13mm BASS Drive. Bluetooth Version 5.3. 22-Hour Marathon Battery Life. Magic Touch, Type-C Charging.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/tws/charg-bass-earbuds-1.webp",
       "/assets/products/tws/charg-bass-earbuds-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/charg/bass/bass-blue-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/charg/bass/bass-01-500x500.webp"
     ]
   },
   {
@@ -571,20 +382,13 @@
     "name": "Hoco EQ33",
     "brand": "Hoco",
     "category": "tws",
-    "price": 850.0,
-    "description": "Driver: 13mm. Bluetooth Version: 5.4. Battery: 300mAh(case), 40mAh(Buds). Playback time: Up to 7 Hours. View More Info.",
-    "source": "https://www.startech.com.bd/hoco-eq33-earbuds",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 850,
+    "description": "Driver: 13mm. Bluetooth Version: 5.4. Battery: 300mAh(case), 40mAh(Buds). Playback time: Up to 7 Hours.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/tws/hoco-eq33-earbuds-1.webp",
       "/assets/products/tws/hoco-eq33-earbuds-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/hoco/eq33/eq33-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/hoco/eq33/eq33-02-500x500.webp"
     ]
   },
   {
@@ -592,20 +396,13 @@
     "name": "Haylou HQ5",
     "brand": "Haylou",
     "category": "tws",
-    "price": 860.0,
-    "description": "-28dB ANC, 4Mic ENC. Connectivity: Bluetooth 6.0. Standby Time: 180 days. Waterproof rating: IPX4. View More Info.",
-    "source": "https://www.startech.com.bd/haylou-hq5-anc-true-wireless-earbuds",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 860,
+    "description": "-28dB ANC, 4Mic ENC. Connectivity: Bluetooth 6.0. Standby Time: 180 days. Waterproof rating: IPX4.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/tws/haylou-hq5-anc-true-wireless-earbuds-1.webp",
       "/assets/products/tws/haylou-hq5-anc-true-wireless-earbuds-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/haylou/hq5/haylou-hq5-white-01-500x500.webp",
-      "https://www.ryans.com/storage/media_gallery/Haylou_HQ51_1750332345.webp"
     ]
   },
   {
@@ -613,20 +410,13 @@
     "name": "Awei T13 Pro TWS Waterproof Touch Sports Earbuds",
     "brand": "Awei",
     "category": "tws",
-    "price": 870.0,
-    "description": "Charging Box Battery: 300mAh. Charging Time: 1.5 Hours. Waterproof: IPX6. Transmission Distance: 10m. View More Info.",
-    "source": "https://www.startech.com.bd/awei-t13-pro-waterproof-earbuds",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 870,
+    "description": "Charging Box Battery: 300mAh. Charging Time: 1.5 Hours. Waterproof: IPX6. Transmission Distance: 10m.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/tws/awei-t13-pro-waterproof-earbuds-1.webp",
       "/assets/products/tws/awei-t13-pro-waterproof-earbuds-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/awei/t13-pro/t13-pro-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/earbuds/awei/t13-pro/t13-pro-02-500x500.webp"
     ]
   },
   {
@@ -634,20 +424,13 @@
     "name": "Apple MacBook Pro 16″ M5 Max",
     "brand": "Apple",
     "category": "laptops",
-    "price": 565000.0,
-    "description": "MPN: MGED4. Processor: Apple M5 Max chip with 18-core CPU, 32-core GPU, 16-core Neural Engine. RAM: 36GB, Storage: 2TB SSD. Display: 16.2\" Liquid Retina XDR display (3024x1964). Features: Backlit Magic Keyboard, Touch ID, Wi-Fi 7, Bluetooth 6. View More Info.",
-    "source": "https://www.startech.com.bd/apple-macbook-pro-m5-max-16-inch",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 565000,
+    "description": "MPN: MGED4. Processor: Apple M5 Max chip with 18-core CPU, 32-core GPU, 16-core Neural Engine. RAM: 36GB, Storage: 2TB SSD. Display: 16.2\" Liquid Retina XDR display (3024x1964). Features: Backlit Magic Keyboard, Touch ID, Wi-Fi 7, Bluetooth 6.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/laptops/apple-macbook-pro-m5-max-16-inch-1.webp",
       "/assets/products/laptops/apple-macbook-pro-m5-max-16-inch-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/apple/macbook-pro-m5/macbook-pro-m5-space-black-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/apple/macbook-pro-m5/macbook-pro-m5-space-black-02-500x500.webp"
     ]
   },
   {
@@ -655,20 +438,13 @@
     "name": "ASUS ROG Zephyrus G16 GU606AR Core Ultra 9 RTX 5070 Ti 12GB Graphics 16\" OLED Gaming Laptop",
     "brand": "Asus",
     "category": "laptops",
-    "price": 570000.0,
-    "description": "MPN: GU606AR-TB080W. Processor: Intel Core Ultra 9 386H (18MB Cache, up to 4.90GHz). Ram: 32GB LPDDR5X , Storage: 1TB PCIe 4.0 NVMe M.2 SSD. Graphics: Nvidia GeForce RTX 5070 Ti 12GB GDDR7. Display: 14.0-inch, 2.5K (2560 x 1600) OLED, 240Hz, 1100 nits. View More Info.",
-    "source": "https://www.startech.com.bd/asus-rog-zephyrus-g16-gu606ar-core-ultra-9-oled-gaming-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 570000,
+    "description": "MPN: GU606AR-TB080W. Processor: Intel Core Ultra 9 386H (18MB Cache, up to 4.90GHz). Ram: 32GB LPDDR5X , Storage: 1TB PCIe 4.0 NVMe M.2 SSD. Graphics: Nvidia GeForce RTX 5070 Ti 12GB GDDR7. Display: 14.0-inch, 2.5K (2560 x 1600) OLED, 240Hz, 1100 nits.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/asus-rog-zephyrus-g16-gu606ar-core-ultra-9-oled-gaming-laptop-1.webp",
       "/assets/products/laptops/asus-rog-zephyrus-g16-gu606ar-core-ultra-9-oled-gaming-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/asus/rog-zephyrus-g16-gu606ar/rog-zephyrus-g16-gu606ar-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/asus/rog-zephyrus-g16-gu606ar/rog-zephyrus-g16-gu606ar-02-500x500.webp"
     ]
   },
   {
@@ -676,20 +452,13 @@
     "name": "Lenovo Legion Pro 7 16IAX10H Core Ultra 9 275HX RTX 5080 16GB Graphics 16\" WQXGA Gaming Laptop",
     "brand": "Lenovo",
     "category": "laptops",
-    "price": 520000.0,
-    "description": "MPN: 83F500BCIN. Processor: Intel Core Ultra 9 275HX with LA3 AI Chip (Up to 5.4GHz, 24C, 24T, 36MB Cache). RAM: 32GB (2x 16GB) DDR5, Storage: 1TB M.2 2242 PCIe 4.0x4 NVMe SSD. Display: 16\" WQXGA (2560x1600) OLED, 240Hz, DisplayHDR 1000, G-SYNC, Low Blue Light. Graphics: NVIDIA GeForce RTX 5080 16GB GDDR7 Boost Clock 2287MHz. View More Info.",
-    "source": "https://www.startech.com.bd/lenovo-legion-pro-7-16iax10h-gaming-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 520000,
+    "description": "MPN: 83F500BCIN. Processor: Intel Core Ultra 9 275HX with LA3 AI Chip (Up to 5.4GHz, 24C, 24T, 36MB Cache). RAM: 32GB (2x 16GB) DDR5, Storage: 1TB M.2 2242 PCIe 4.0x4 NVMe SSD. Display: 16\" WQXGA (2560x1600) OLED, 240Hz, DisplayHDR 1000, G-SYNC, Low Blue Light. Graphics: NVIDIA GeForce RTX 5080 16GB GDDR7 Boost Clock 2287MHz.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/lenovo-legion-pro-7-16iax10h-gaming-laptop-1.webp",
       "/assets/products/laptops/lenovo-legion-pro-7-16iax10h-gaming-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/legion-pro-7-16iax10h/legion-pro-7-16iax10h-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/legion-pro-7-16iax10h/legion-pro-7-16iax10h-02-500x500.webp"
     ]
   },
   {
@@ -697,20 +466,13 @@
     "name": "ASUS Zenbook Duo UX8407AA Core Ultra X7 358H 14\" 3K OLED Touch Laptop",
     "brand": "Asus",
     "category": "laptops",
-    "price": 480000.0,
-    "description": "MPN: UX8407AA-SN999W. Processor: Intel Core Ultra X7 358H (18MB Cache, up to 4.8 GHz). RAM: 32GB LPDDR5X, Storage: 1TB M.2 NVMe PCIe 4.0 SSD. Display: 14\", 3K (2880 x 1800) OLED, 144Hz, 0.2ms, Touch Screen. Features: Backlit Keyboard, Thunderbolt, WiFi 7, AI Integrated, Military Grade. View More Info.",
-    "source": "https://www.startech.com.bd/asus-zenbook-duo-ux8407aa-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 480000,
+    "description": "MPN: UX8407AA-SN999W. Processor: Intel Core Ultra X7 358H (18MB Cache, up to 4.8 GHz). RAM: 32GB LPDDR5X, Storage: 1TB M.2 NVMe PCIe 4.0 SSD. Display: 14\", 3K (2880 x 1800) OLED, 144Hz, 0.2ms, Touch Screen. Features: Backlit Keyboard, Thunderbolt, WiFi 7, AI Integrated, Military Grade.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/asus-zenbook-duo-ux8407aa-laptop-1.webp",
       "/assets/products/laptops/asus-zenbook-duo-ux8407aa-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/asus/zenbook-duo-ux8407aa/zenbook-duo-ux8407aa-07-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/asus/zenbook-duo-ux8407aa/zenbook-duo-ux8407aa-02-500x500.webp"
     ]
   },
   {
@@ -718,20 +480,13 @@
     "name": "Walton Prelude N50 Pro Pentium Silver N5030 14\" FHD Laptop",
     "brand": "Walton",
     "category": "laptops",
-    "price": 31000.0,
-    "description": "Processor: Intel Pentium Silver N5030 (4MB Cache, 1.10 GHz up to 3.10 GHz). RAM: 8GB DDR4, Storage: 256GB SSD. Display: 14\" FHD (1920x1080). Features: Bangla Keyboard, Type-C. View More Info.",
-    "source": "https://www.startech.com.bd/walton-prelude-n50-pro-pentium-silver-n5030-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 31000,
+    "description": "Processor: Intel Pentium Silver N5030 (4MB Cache, 1.10 GHz up to 3.10 GHz). RAM: 8GB DDR4, Storage: 256GB SSD. Display: 14\" FHD (1920x1080). Features: Bangla Keyboard, Type-C.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/walton-prelude-n50-pro-pentium-silver-n5030-laptop-1.webp",
       "/assets/products/laptops/walton-prelude-n50-pro-pentium-silver-n5030-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/walton/prelude-n41-pro/prelude-n41-pro-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/walton/prelude-n41-pro/prelude-n41-pro-02-500x500.webp"
     ]
   },
   {
@@ -739,20 +494,13 @@
     "name": "Chuwi HeroBook Pro Intel Celeron N4020 14.1 inch Full HD Laptop with Windows 11",
     "brand": "Chuwi",
     "category": "laptops",
-    "price": 38000.0,
-    "description": "Intel Celeron Processor N4020 (4M Cache, 1.10 GHz up to 2.80 GHz). 8GB LPDDR4 RAM. 256GB SSD. 14.1 Inch(1920 x 1080) IPS Anti-Glare Display. View More Info.",
-    "source": "https://www.startech.com.bd/chuwi-herobook-pro-intel-celeron-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 38000,
+    "description": "Intel Celeron Processor N4020 (4M Cache, 1.10 GHz up to 2.80 GHz). 8GB LPDDR4 RAM. 256GB SSD. 14.1 Inch(1920 x 1080) IPS Anti-Glare Display.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/chuwi-herobook-pro-intel-celeron-laptop-1.webp",
       "/assets/products/laptops/chuwi-herobook-pro-intel-celeron-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/herobook/herobook-pro/herobook-pro-00000-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/herobook/herobook-pro/herobook-pro-2-500x500.jpg"
     ]
   },
   {
@@ -760,20 +508,13 @@
     "name": "Chuwi HeroBook Plus Intel N4020 15.6\" Inch FHD Laptop",
     "brand": "Chuwi",
     "category": "laptops",
-    "price": 38000.0,
-    "description": "Display : 15.6 Inch(1920 x 1080) IPS Anti-Glare Display. Processor: Intel Celeron N4020 (4M Cache, 1.10GHz - 2.80GHz). RAM: 8GB LPDDR4 RAM. Storage: 256GB M.2SSD. View More Info.",
-    "source": "https://www.startech.com.bd/chuwi-herobook-plus-intel-n4020-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 38000,
+    "description": "Display : 15.6 Inch(1920 x 1080) IPS Anti-Glare Display. Processor: Intel Celeron N4020 (4M Cache, 1.10GHz - 2.80GHz). RAM: 8GB LPDDR4 RAM. Storage: 256GB M.2SSD.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/chuwi-herobook-plus-intel-n4020-laptop-1.webp",
       "/assets/products/laptops/chuwi-herobook-plus-intel-n4020-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/herobook-plus/herobook-plus-002-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/herobook-plus/herobook-plus-001-500x500.webp"
     ]
   },
   {
@@ -781,20 +522,13 @@
     "name": "Chuwi GemiBook XPro Intel Celeron N100 14.1 inch Full HD Laptop",
     "brand": "Chuwi",
     "category": "laptops",
-    "price": 39500.0,
-    "description": "Processor: Intel Celeron N100 (4M Cache, 0.8GHz - 3.4GHz). RAM: 8GB DDR4, Storage: 256GB M.2 2280 SSD. Display: 14.1 Inch(1920 x 1080) IPS Anti-Glare Display. Features: Type-C, WiFi 6, Bluetooth 5.2. View More Info.",
-    "source": "https://www.startech.com.bd/chuwi-gemibook-xpro-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 39500,
+    "description": "Processor: Intel Celeron N100 (4M Cache, 0.8GHz - 3.4GHz). RAM: 8GB DDR4, Storage: 256GB M.2 2280 SSD. Display: 14.1 Inch(1920 x 1080) IPS Anti-Glare Display. Features: Type-C, WiFi 6, Bluetooth 5.2.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/chuwi-gemibook-xpro-laptop-1.webp",
       "/assets/products/laptops/chuwi-gemibook-xpro-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/gemibook-xpro/gemibook-xpro-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/gemibook-xpro/gemibook-xpro-02-500x500.webp"
     ]
   },
   {
@@ -802,20 +536,13 @@
     "name": "Chuwi GemiBook Plus Intel Celeron N5030 15.6\" FHD Laptop",
     "brand": "Chuwi",
     "category": "laptops",
-    "price": 39500.0,
-    "description": "Processor: Intel Celeron N5030 (4MB Cache, 1.10 GHz - 3.10 GHz). RAM: 8GB DDR4 , Storage: 256GB M.2 SSD. Display: 15.6 Inch (1920 x 1080) Anti-Glare Display. Features: Chiclet Keyboard, Wi-Fi 6 802.11ax, Bluetooth 5.2. View More Info.",
-    "source": "https://www.startech.com.bd/chuwi-gemibook-plus-celeron-n5030-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 39500,
+    "description": "Processor: Intel Celeron N5030 (4MB Cache, 1.10 GHz - 3.10 GHz). RAM: 8GB DDR4 , Storage: 256GB M.2 SSD. Display: 15.6 Inch (1920 x 1080) Anti-Glare Display. Features: Chiclet Keyboard, Wi-Fi 6 802.11ax, Bluetooth 5.2.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/chuwi-gemibook-plus-celeron-n5030-laptop-1.webp",
       "/assets/products/laptops/chuwi-gemibook-plus-celeron-n5030-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/gemibook-plus-n150/gemibook-plus-n150-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/gemibook-plus-n150/gemibook-plus-n150-02-500x500.webp"
     ]
   },
   {
@@ -823,20 +550,13 @@
     "name": "Chuwi CoreBook Core i3 10th Gen 14\" FHD Laptop",
     "brand": "Chuwi",
     "category": "laptops",
-    "price": 45000.0,
-    "description": "Processor: Intel Core i3-10100y (4MB Cache, 1.3GHz–3.9GHz). RAM: 8GB Storage: 256GB M.2 2242 PCIe NVMe SSD. Display: 14\" FHD (1920 x 1080) IPS Display. Features: 4K Display Expansion, Wi-Fi 6, Bluetooth 5.2. View More Info.",
-    "source": "https://www.startech.com.bd/chuwi-corebook-core-i3-fhd-laptop",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 45000,
+    "description": "Processor: Intel Core i3-10100y (4MB Cache, 1.3GHz–3.9GHz). RAM: 8GB Storage: 256GB M.2 2242 PCIe NVMe SSD. Display: 14\" FHD (1920 x 1080) IPS Display. Features: 4K Display Expansion, Wi-Fi 6, Bluetooth 5.2.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/laptops/chuwi-corebook-core-i3-fhd-laptop-1.webp",
       "/assets/products/laptops/chuwi-corebook-core-i3-fhd-laptop-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/corebook-i3/corebook-i3-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/corebook-i3/corebook-i3-02-500x500.webp"
     ]
   },
   {
@@ -845,19 +565,12 @@
     "brand": "Fujifilm",
     "category": "cameras",
     "price": 15000,
-    "description": "Lens: 2 Components, 2 Elements, f = 60mm, 1:12.7. Photo Picture Size: 62 mm × 46 mm, Selfie Mirror. Programmed Electronic Shutter 1/2 to 1/250 sec. Constant Firing Flash (Automatic Light Adjustment). View More Info.",
-    "source": "https://www.startech.com.bd/fujifilm-instax-mini-12-instant-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "Demo reference price from the retailer metadata. Check current availability at the source.",
+    "description": "Lens: 2 Components, 2 Elements, f = 60mm, 1:12.7. Photo Picture Size: 62 mm × 46 mm, Selfie Mirror. Programmed Electronic Shutter 1/2 to 1/250 sec. Constant Firing Flash (Automatic Light Adjustment).",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/cameras/fujifilm-instax-mini-12-instant-camera-1.webp",
       "/assets/products/cameras/fujifilm-instax-mini-12-instant-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/instant-camera/fujifilm/instax-mini-12/instax-mini-12-pastel-blue-500x500.webp",
-      "https://www.startech.com.bd/image/catalog/instant-camera/fujifilm/instax-mini-12/instax-mini-12-08.webp"
     ]
   },
   {
@@ -865,20 +578,13 @@
     "name": "Sony ZV-1F 20.1 MP 4K Vlogging Digital Camera",
     "brand": "Sony",
     "category": "cameras",
-    "price": 55500.0,
-    "description": "Lens - ZEISS 20mm-Equivalent f/2-f/8 Lens. Mega Pixels - 20.1 Mega Pixels. Sensor Type - Exmor RS CMOS sensor. Built-in Directional 3-Capsule Mic for high quality audio. View More Info.",
-    "source": "https://www.startech.com.bd/sony-zv-1f-20-1-mp-digital-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 55500,
+    "description": "Lens - ZEISS 20mm-Equivalent f/2-f/8 Lens. Mega Pixels - 20.1 Mega Pixels. Sensor Type - Exmor RS CMOS sensor. Built-in Directional 3-Capsule Mic for high quality audio.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/sony-zv-1f-20-1-mp-digital-camera-1.webp",
       "/assets/products/cameras/sony-zv-1f-20-1-mp-digital-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/digital-camera/sony/zv-1f/sony-zv-1f-201-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/camera/digital-camera/sony/zv-1f/sony-zv-1f-500x500.webp"
     ]
   },
   {
@@ -886,20 +592,13 @@
     "name": "Sony ZV-E10 24.2MP 4k Touchscreen Vlogging Digital Camera with 16-50mm Lens",
     "brand": "Sony",
     "category": "cameras",
-    "price": 75500.0,
-    "description": "Large APS-C type (23.5 x 15.6 mm), Exmor CMOS sensor. Approx. 24.2 megapixels (Effective). 7.5 cm (3.0-type) type TFT Display. 4K video with oversampling for greater detail. View More Info.",
-    "source": "https://www.startech.com.bd/sony-zv-e10-vlogging-camera-with-16-50mm-lens",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 75500,
+    "description": "Large APS-C type (23.5 x 15.6 mm), Exmor CMOS sensor. Approx. 24.2 megapixels (Effective). 7.5 cm (3.0-type) type TFT Display. 4K video with oversampling for greater detail.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/sony-zv-e10-vlogging-camera-with-16-50mm-lens-1.webp",
       "/assets/products/cameras/sony-zv-e10-vlogging-camera-with-16-50mm-lens-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/digital-camera/sony/zv-e10/zv-e10-01-500x500.jpg",
-      "https://www.startech.com.bd/image/cache/catalog/camera/digital-camera/sony/zv-e10/zv-e10-02-500x500.jpg"
     ]
   },
   {
@@ -907,20 +606,13 @@
     "name": "SJCAM ZV200 5K 80MP Digital Camera",
     "brand": "SJCAM",
     "category": "cameras",
-    "price": 11999.0,
-    "description": "Video Resolution: 5K(4608*2650)30fps. Screen: 2.8″ IPS Rotatable, Sony CMOS. 6-axis gyroscope stabilization, 16X Digital Zoom. 1x Built-in Microphone, 1x Speaker. View More Info.",
-    "source": "https://www.startech.com.bd/sjcam-zv200-80mp-digital-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 11999,
+    "description": "Video Resolution: 5K(4608*2650)30fps. Screen: 2.8″ IPS Rotatable, Sony CMOS. 6-axis gyroscope stabilization, 16X Digital Zoom. 1x Built-in Microphone, 1x Speaker.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/sjcam-zv200-80mp-digital-camera-1.webp",
       "/assets/products/cameras/sjcam-zv200-80mp-digital-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/sjcam/zv200/zv200-03-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/sjcam/zv200/zv200-04-500x500.webp"
     ]
   },
   {
@@ -928,20 +620,13 @@
     "name": "SJCAM SJ4000 Dual Screen Full HD WiFi Waterproof Sports Action Camera",
     "brand": "SJCAM",
     "category": "cameras",
-    "price": 5900.0,
-    "description": "4K 30FPS. 1.3\" Front Screen, 2\" TFT LCD Back Screen. Maximum Storage: 128GB. Battery Capacity: 900 mAh. View More Info.",
-    "source": "https://www.startech.com.bd/sjcam-sj4000-dual-screen-wifi-sports-action-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 5900,
+    "description": "4K 30FPS. 1.3\" Front Screen, 2\" TFT LCD Back Screen. Maximum Storage: 128GB. Battery Capacity: 900 mAh.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/sjcam-sj4000-dual-screen-wifi-sports-action-camera-1.webp",
       "/assets/products/cameras/sjcam-sj4000-dual-screen-wifi-sports-action-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/sjcam/sj4000-dual-screen/sj4000-dual-screen-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/sjcam/sj4000-dual-screen/sj4000-dual-screen-02-500x500.webp"
     ]
   },
   {
@@ -949,20 +634,13 @@
     "name": "ACEFAST X1 4K Waterproof Action Camera",
     "brand": "ACEFAST",
     "category": "cameras",
-    "price": 12500.0,
-    "description": "Video up to 4K Ultra HD, Photo up to 20MP. 2.1\" LCD Touch Screen, Resolution 390×320px. EIS Electronic Anti-Shake Stabilization. IPX8 Waterproof up to 21 Meters. View More Info.",
-    "source": "https://www.startech.com.bd/acefast-x1-4k-action-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 12500,
+    "description": "Video up to 4K Ultra HD, Photo up to 20MP. 2.1\" LCD Touch Screen, Resolution 390×320px. EIS Electronic Anti-Shake Stabilization. IPX8 Waterproof up to 21 Meters.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/acefast-x1-4k-action-camera-1.webp",
       "/assets/products/cameras/acefast-x1-4k-action-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/acefast/x1-/x1-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/acefast/x1-/x1-02-500x500.webp"
     ]
   },
   {
@@ -970,20 +648,13 @@
     "name": "Blisbond Pro3 4K Portable Dual-Screen Action Camera",
     "brand": "Blisbond",
     "category": "cameras",
-    "price": 12000.0,
-    "description": "Video Recording: up to 4K 60/30Fps. Battery Capacity: 1800mAh. Built-in 6-axis anti-shake gyroscope. Built-in waterproof microphone. View More Info.",
-    "source": "https://www.startech.com.bd/blisbond-pro3-4k-action-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 12000,
+    "description": "Video Recording: up to 4K 60/30Fps. Battery Capacity: 1800mAh. Built-in 6-axis anti-shake gyroscope. Built-in waterproof microphone.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/blisbond-pro3-4k-action-camera-1.webp",
       "/assets/products/cameras/blisbond-pro3-4k-action-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/blisbond/pro3/pro3-500x500.webp",
-      "https://assets.zipper.com.bd/uploads/products/1200/ei-qwrwr-blisbond-pro3-portable-dual-screen-action-camera-1.webp"
     ]
   },
   {
@@ -991,20 +662,13 @@
     "name": "Ausek AT-M40R Touch Wireless Mic Combo 5K WiFi Waterproof Action Camera",
     "brand": "AUSEK",
     "category": "cameras",
-    "price": 7830.0,
-    "description": "5K 30fps (4608*2592) Recording. Display: LCD Touch Screen With Wireless Mic. EIS Support 4K60/30fps 2.7K 60/ 30fps, 1080P 60/30fps, 720P 120/60/30fps. Memory: Micro SD support up to 128GB. View More Info.",
-    "source": "https://www.startech.com.bd/ausek-at-m40r-wireless-mic-combo-action-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 7830,
+    "description": "5K 30fps (4608*2592) Recording. Display: LCD Touch Screen With Wireless Mic. EIS Support 4K60/30fps 2.7K 60/ 30fps, 1080P 60/30fps, 720P 120/60/30fps. Memory: Micro SD support up to 128GB.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/ausek-at-m40r-wireless-mic-combo-action-camera-1.webp",
       "/assets/products/cameras/ausek-at-m40r-wireless-mic-combo-action-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/ausek/at-m40r/m40r-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/ausek/at-m40r/m40r-02-500x500.webp"
     ]
   },
   {
@@ -1012,20 +676,13 @@
     "name": "Ausek AT-M40R Combo 5K Wifi Waterproof Action Camera",
     "brand": "AUSEK",
     "category": "cameras",
-    "price": 6790.0,
-    "description": "5K 30fps (4608*2592) Recording. Dual LCD Screen. EIS Support 4K60/30fps 2.7K 60/ 30fps, 1080P 60/30fps, 720P 120/60/30fps. Memory: Micro SD support up to 128GB. View More Info.",
-    "source": "https://www.startech.com.bd/ausek-at-m40r-combo-action-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 6790,
+    "description": "5K 30fps (4608*2592) Recording. Dual LCD Screen. EIS Support 4K60/30fps 2.7K 60/ 30fps, 1080P 60/30fps, 720P 120/60/30fps. Memory: Micro SD support up to 128GB.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/ausek-at-m40r-combo-action-camera-1.webp",
       "/assets/products/cameras/ausek-at-m40r-combo-action-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/ausek/at-m40r/m40r-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/ausek/at-m40r/m40r-02-500x500.webp"
     ]
   },
   {
@@ -1033,20 +690,13 @@
     "name": "Ausek AT-M40R Touch Combo 5K WiFi Waterproof Action Camera",
     "brand": "AUSEK",
     "category": "cameras",
-    "price": 7290.0,
-    "description": "5K 30fps (4608*2592) Recording. Dual LCD Touch Screen. EIS Support 4K60/30fps 2.7K 60/ 30fps, 1080P 60/30fps, 720P 120/60/30fps. Memory: Micro SD support up to 128GB. View More Info.",
-    "source": "https://www.startech.com.bd/ausek-at-m40r-touch-combo-action-camera",
-    "sourceLabel": "Star Tech",
-    "priceNote": "",
+    "price": 7290,
+    "description": "5K 30fps (4608*2592) Recording. Dual LCD Touch Screen. EIS Support 4K60/30fps 2.7K 60/ 30fps, 1080P 60/30fps, 720P 120/60/30fps. Memory: Micro SD support up to 128GB.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/cameras/ausek-at-m40r-touch-combo-action-camera-1.webp",
       "/assets/products/cameras/ausek-at-m40r-touch-combo-action-camera-2.webp"
-    ],
-    "imageSources": [
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/ausek/at-m40r/m40r-01-500x500.webp",
-      "https://www.startech.com.bd/image/cache/catalog/camera/action-camera/ausek/at-m40r/m40r-02-500x500.webp"
     ]
   },
   {
@@ -1054,20 +704,13 @@
     "name": "Nike Air Jordan 1 Low Shadow",
     "brand": "Nike",
     "category": "sneakers",
-    "price": 4760.0,
+    "price": 4760,
     "description": "Nike Air Jordan 1 Low Shadow. The gallery shows the upper, side profile and outsole of this Jordan colorway.",
-    "source": "https://dhakastep.com/product/nike-air-jordan-1-low-shadow",
-    "sourceLabel": "Dhaka Step",
-    "priceNote": "",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/sneakers/nike-air-jordan-1-low-shadow-1.webp",
       "/assets/products/sneakers/nike-air-jordan-1-low-shadow-2.webp"
-    ],
-    "imageSources": [
-      "https://dhakastep.com/uploads/products/1794396877_JXnPvwAx.webp",
-      "https://dhakastep.com/uploads/products/hover_1794396877_PB0MJ9kQ.webp"
     ]
   },
   {
@@ -1075,20 +718,13 @@
     "name": "Puma Palermo Moda Vintage Women's Sneaker",
     "brand": "Puma",
     "category": "sneakers",
-    "price": 19780.0,
+    "price": 19780,
     "description": "Puma Palermo Moda Vintage Women's Sneaker. The gallery shows the upper and sole of this style.",
-    "source": "https://saira.com.bd/products/puma-palermo-moda-vintage-women-s-sneaker",
-    "sourceLabel": "SAIRA",
-    "priceNote": "Listed starting price in BDT. The retailer price may vary by size or colour.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/sneakers/puma-palermo-moda-vintage-women-s-sneaker-1.webp",
       "/assets/products/sneakers/puma-palermo-moda-vintage-women-s-sneaker-2.webp"
-    ],
-    "imageSources": [
-      "https://saira.com.bd/cdn/shop/files/717opi1YvQL.jpg?v=1794230197&width=650",
-      "https://saira.com.bd/cdn/shop/files/81IBiYIrFSL.jpg?v=1794209367&width=650"
     ]
   },
   {
@@ -1096,20 +732,13 @@
     "name": "Nike Air Jordan 4 Retro (White Cement)",
     "brand": "Nike",
     "category": "sneakers",
-    "price": 6080.0,
+    "price": 6080,
     "description": "Nike Air Jordan 4 Retro (White Cement ). The gallery shows the upper, side profile and outsole of this Jordan colorway.",
-    "source": "https://dhakastep.com/product/nike-air-jordan-4-retro-white-cement",
-    "sourceLabel": "Dhaka Step",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/sneakers/nike-air-jordan-4-retro-white-cement-1.webp",
       "/assets/products/sneakers/nike-air-jordan-4-retro-white-cement-2.webp"
-    ],
-    "imageSources": [
-      "https://dhakastep.com/uploads/products/1793256835_N3C0ToAz.webp",
-      "https://dhakastep.com/uploads/products/hover_1793256835_T080nhsh.webp"
     ]
   },
   {
@@ -1117,20 +746,13 @@
     "name": "Air Jordan Travis Scott",
     "brand": "Air Jordan",
     "category": "sneakers",
-    "price": 5760.0,
+    "price": 5760,
     "description": "Air Jordan Travis Scott. The gallery shows the upper, side profile and outsole of this Jordan colorway.",
-    "source": "https://dhakastep.com/product/air-jordan-travis-stcott",
-    "sourceLabel": "Dhaka Step",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/sneakers/air-jordan-travis-stcott-1.webp",
       "/assets/products/sneakers/air-jordan-travis-stcott-2.webp"
-    ],
-    "imageSources": [
-      "https://dhakastep.com/uploads/products/1793194498_A3smNVa8.webp",
-      "https://dhakastep.com/uploads/products/hover_1793194498_eqszTqcN.webp"
     ]
   },
   {
@@ -1138,20 +760,13 @@
     "name": "Air Jordan 1 Low OG Coconut Milk",
     "brand": "Air Jordan",
     "category": "sneakers",
-    "price": 5500.0,
+    "price": 5500,
     "description": "Air Jordan 1 Low OG Coconut Milk. The gallery shows the upper, side profile and outsole of this Jordan colorway.",
-    "source": "https://dhakastep.com/product/air-jordan-1-low-og-mocha",
-    "sourceLabel": "Dhaka Step",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/sneakers/air-jordan-1-low-og-mocha-1.webp",
       "/assets/products/sneakers/air-jordan-1-low-og-mocha-2.webp"
-    ],
-    "imageSources": [
-      "https://dhakastep.com/uploads/products/1793170366_caLlVvRi.webp",
-      "https://dhakastep.com/uploads/products/hover_1793170366_mCHus4it.webp"
     ]
   },
   {
@@ -1159,20 +774,13 @@
     "name": "Puma Speedcat OG Women's Sneaker",
     "brand": "Puma",
     "category": "sneakers",
-    "price": 19420.0,
+    "price": 19420,
     "description": "Puma Speedcat OG Women's Sneaker. The gallery shows the upper and sole of this style.",
-    "source": "https://saira.com.bd/products/puma-speedcat-og-women-s-sneaker",
-    "sourceLabel": "SAIRA",
-    "priceNote": "Listed starting price in BDT. The retailer price may vary by size or colour.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/sneakers/puma-speedcat-og-women-s-sneaker-1.webp",
       "/assets/products/sneakers/puma-speedcat-og-women-s-sneaker-2.webp"
-    ],
-    "imageSources": [
-      "https://saira.com.bd/cdn/shop/files/51dAgPgjZJL.jpg?v=1794230195&width=650",
-      "https://saira.com.bd/cdn/shop/files/21oixQywSCL.jpg?v=1794209376&width=650"
     ]
   },
   {
@@ -1180,20 +788,13 @@
     "name": "Puma Velocity Nitro 4 Women's Running Shoe",
     "brand": "Puma",
     "category": "sneakers",
-    "price": 20440.0,
+    "price": 20440,
     "description": "Puma Velocity Nitro 4 Women's Running Shoe. The gallery shows the upper and sole of this style.",
-    "source": "https://saira.com.bd/products/puma-velocity-nitro-4-women-s-running-shoe",
-    "sourceLabel": "SAIRA",
-    "priceNote": "Listed starting price in BDT. The retailer price may vary by size or colour.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/sneakers/puma-velocity-nitro-4-women-s-running-shoe-1.webp",
       "/assets/products/sneakers/puma-velocity-nitro-4-women-s-running-shoe-2.webp"
-    ],
-    "imageSources": [
-      "https://saira.com.bd/cdn/shop/files/71FBtuyAXML.jpg?v=1794230196&width=650",
-      "https://saira.com.bd/cdn/shop/files/411Io2fQ-JL.jpg?v=1794209370&width=650"
     ]
   },
   {
@@ -1201,20 +802,13 @@
     "name": "Puma Carina 3.0 Suede Women's Sneaker",
     "brand": "Puma",
     "category": "sneakers",
-    "price": 18160.0,
+    "price": 18160,
     "description": "Puma Carina 3.0 Suede Women's Sneaker. The gallery shows the upper and sole of this style.",
-    "source": "https://saira.com.bd/products/puma-carina-3-0-suede-women-s-sneaker",
-    "sourceLabel": "SAIRA",
-    "priceNote": "Listed starting price in BDT. The retailer price may vary by size or colour.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/sneakers/puma-carina-3-0-suede-women-s-sneaker-1.webp",
       "/assets/products/sneakers/puma-carina-3-0-suede-women-s-sneaker-2.webp"
-    ],
-    "imageSources": [
-      "https://saira.com.bd/cdn/shop/files/61E2-ArGMmL.jpg?v=1794230195&width=650",
-      "https://saira.com.bd/cdn/shop/files/61HQSvuBv_L.jpg?v=1794209363&width=650"
     ]
   },
   {
@@ -1222,20 +816,13 @@
     "name": "Puma Softride Mayve 2 Women's Sneaker",
     "brand": "Puma",
     "category": "sneakers",
-    "price": 16350.0,
+    "price": 16350,
     "description": "Puma Softride Mayve 2 Women's Sneaker. The gallery shows the upper and sole of this style.",
-    "source": "https://saira.com.bd/products/puma-softride-mayve-2-women-s-sneaker",
-    "sourceLabel": "SAIRA",
-    "priceNote": "Listed starting price in BDT. The retailer price may vary by size or colour.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/sneakers/puma-softride-mayve-2-women-s-sneaker-1.webp",
       "/assets/products/sneakers/puma-softride-mayve-2-women-s-sneaker-2.webp"
-    ],
-    "imageSources": [
-      "https://saira.com.bd/cdn/shop/files/61nMFTILGnL.jpg?v=1794230195&width=650",
-      "https://saira.com.bd/cdn/shop/files/31k6WdyC1wL.jpg?v=1794209384&width=650"
     ]
   },
   {
@@ -1243,20 +830,13 @@
     "name": "Puma H-Street New Mesh WNS Women's Sneaker",
     "brand": "Puma",
     "category": "sneakers",
-    "price": 23260.0,
+    "price": 23260,
     "description": "Puma H-Street New Mesh WNS Women's Sneaker. The gallery shows the upper and sole of this style.",
-    "source": "https://saira.com.bd/products/puma-h-street-new-mesh-wns-women-s-sneaker",
-    "sourceLabel": "SAIRA",
-    "priceNote": "Listed starting price in BDT. The retailer price may vary by size or colour.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/sneakers/puma-h-street-new-mesh-wns-women-s-sneaker-1.webp",
       "/assets/products/sneakers/puma-h-street-new-mesh-wns-women-s-sneaker-2.webp"
-    ],
-    "imageSources": [
-      "https://saira.com.bd/cdn/shop/files/51nMXP1Ey6L.jpg?v=1794230195&width=650",
-      "https://saira.com.bd/cdn/shop/files/51FPyCqo8HL.jpg?v=1794209380&width=650"
     ]
   },
   {
@@ -1264,20 +844,13 @@
     "name": "Regular Fit Solid Casual Shirt · Birch",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 2195.0,
+    "price": 2195,
     "description": "A regular fit solid casual shirt in birch. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-282",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-282-1.webp",
       "/assets/products/shirts/m-c-shirt-282-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC03834_fa396b39-137e-4429-a8a6-77bf91215756_533x.jpg?v=1793270693&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC03850_cc0009ca-c351-46b8-9230-e46ee08ae851_533x.jpg?v=1793270692&width=650"
     ]
   },
   {
@@ -1285,20 +858,13 @@
     "name": "Regular Fit Solid Casual Shirt · Beige",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 1995.0,
+    "price": 1995,
     "description": "A regular fit solid casual shirt in beige. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-280",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-280-1.webp",
       "/assets/products/shirts/m-c-shirt-280-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC03924_43064f12-fb06-43f4-a017-06776ee44f9f_533x.jpg?v=1793013373&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC03942_82030551-dcfa-4f81-9d9c-c6b2df7c4820_533x.jpg?v=1793013373&width=650"
     ]
   },
   {
@@ -1306,20 +872,13 @@
     "name": "Regular Fit Printed Casual Shirt · Abstract Paisley",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 1995.0,
+    "price": 1995,
     "description": "A regular fit printed casual shirt in abstract paisley. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-279",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-279-1.webp",
       "/assets/products/shirts/m-c-shirt-279-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/PaisleyShirtandLight-BlueDenimPortrait_533x.png?v=1792323219&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/PaisleyShirtandLightBlueJeans_533x.png?v=1792323219&width=650"
     ]
   },
   {
@@ -1327,20 +886,13 @@
     "name": "Regular Fit Solid Casual Shirt · Agave Green",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 1895.0,
+    "price": 1895,
     "description": "A regular fit solid casual shirt in agave green. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-278",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-278-1.webp",
       "/assets/products/shirts/m-c-shirt-278-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/OliveShirt_Wide-LegDenimModel_533x.png?v=1792323419&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC03121_dab99287-034b-4524-8c5c-9d004a732a7c_533x.jpg?v=1792323419&width=650"
     ]
   },
   {
@@ -1348,20 +900,13 @@
     "name": "Regular Fit Stripe Casual Shirt · Brown & White Stripe",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 1895.0,
+    "price": 1895,
     "description": "A regular fit stripe casual shirt in brown & white stripe. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-277",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-277-1.webp",
       "/assets/products/shirts/m-c-shirt-277-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC01943_9f8908e1-0a56-421b-a1a4-c0a410667a7f_533x.jpg?v=1791453395&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC01961_de49f952-aa45-48dc-8d67-ef1cf3a351bd_533x.jpg?v=1791453395&width=650"
     ]
   },
   {
@@ -1369,20 +914,13 @@
     "name": "Regular Fit Denim Casual Shirt · Sapphire Blue",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 2195.0,
+    "price": 2195,
     "description": "A regular fit denim casual shirt in sapphire blue. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-276",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-276-1.webp",
       "/assets/products/shirts/m-c-shirt-276-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC01981_0f4ca326-3bbe-46e8-9d9f-14daee6ada2c_533x.jpg?v=1793161640&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC01984_c6c93cba-3291-4378-aad9-1fdcb06e4e9b_533x.jpg?v=1793161640&width=650"
     ]
   },
   {
@@ -1390,20 +928,13 @@
     "name": "Regular Fit Denim Casual Shirt · Ice Blue",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 2195.0,
+    "price": 2195,
     "description": "A regular fit denim casual shirt in ice blue. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-274",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-274-1.webp",
       "/assets/products/shirts/m-c-shirt-274-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC01658_223aa2f0-3a0b-42c3-a0ae-6041b0db8947_533x.jpg?v=1793161834&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC01691_f776b3ac-cb31-4e61-8900-0676e6fe7c48_533x.jpg?v=1793161834&width=650"
     ]
   },
   {
@@ -1411,20 +942,13 @@
     "name": "Regular Fit Check Casual Shirt · Navy & Blue Check",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 1995.0,
+    "price": 1995,
     "description": "A regular fit check casual shirt in navy & blue check. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-273",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-273-1.webp",
       "/assets/products/shirts/m-c-shirt-273-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC07753_0532bd27-6d5e-4648-a1ae-d76f5031bb76_533x.jpg?v=1789880288&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC07768_cd8153ad-8e3b-400f-a8fd-9ccba7f09c3f_533x.jpg?v=1789880289&width=650"
     ]
   },
   {
@@ -1432,20 +956,13 @@
     "name": "Regular Fit Solid Casual Shirt · Rich Green",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 2195.0,
+    "price": 2195,
     "description": "A regular fit solid casual shirt in rich green. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-272",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-272-1.webp",
       "/assets/products/shirts/m-c-shirt-272-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC7708_6a0df7a9-faf0-4058-8ad4-300255a9a429_533x.jpg?v=1792645672&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC8777_533x.jpg?v=1794985893&width=650"
     ]
   },
   {
@@ -1453,20 +970,13 @@
     "name": "Regular Fit Check Casual Shirt · Brown White Check",
     "brand": "YELLOW",
     "category": "shirts",
-    "price": 2195.0,
+    "price": 2195,
     "description": "A regular fit check casual shirt in brown white check. The gallery shows the front and a second view of the shirt.",
-    "source": "https://www.yellowclothing.net/products/m-c-shirt-271",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/shirts/m-c-shirt-271-1.webp",
       "/assets/products/shirts/m-c-shirt-271-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC03490_da9a168f-3404-4180-91fd-3065796d847a_533x.jpg?v=1793012981&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC03508_db899c01-c982-4c3a-807f-0f3996eaf572_533x.jpg?v=1793012981&width=650"
     ]
   },
   {
@@ -1474,20 +984,13 @@
     "name": "Slim Fit Blue Jeans · Jordy Blue",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 2195.0,
+    "price": 2195,
     "description": "Slim Fit Blue Jeans in jordy blue. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-denim-140",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/pants/m-denim-140-1.webp",
       "/assets/products/pants/m-denim-140-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC2510_0abf90f0-1d9c-48b2-8210-d75dcf819918_533x.jpg?v=1794641251&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC2513_533x.jpg?v=1794641252&width=650"
     ]
   },
   {
@@ -1495,20 +998,13 @@
     "name": "Straight Fit Fashion Trousers · Dark Brown",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 2195.0,
+    "price": 2195,
     "description": "Straight Fit Fashion Trousers in dark brown. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-fashion-trouser-42",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-fashion-trouser-42-1.webp",
       "/assets/products/pants/m-fashion-trouser-42-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC8913_55054f47-04ab-4375-8916-36af25d17612_533x.jpg?v=1795246972&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC8910_533x.jpg?v=1795246980&width=650"
     ]
   },
   {
@@ -1516,20 +1012,13 @@
     "name": "Straight Fit Grey Jeans · Light Grey",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 2895.0,
+    "price": 2895,
     "description": "Straight Fit Grey Jeans in light grey. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-denim-139",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-denim-139-1.webp",
       "/assets/products/pants/m-denim-139-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC2389_ef5394d1-2977-4b83-bdef-bbdc9a2120f2_533x.jpg?v=1793791213&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC2386_9b636bf1-10a1-4c7b-a5b8-74144b277eb4_533x.jpg?v=1793791214&width=650"
     ]
   },
   {
@@ -1537,20 +1026,13 @@
     "name": "Straight Fit Blue Jeans · Washed Blue",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 2895.0,
+    "price": 2895,
     "description": "Straight Fit Blue Jeans in washed blue. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-denim-138",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-denim-138-1.webp",
       "/assets/products/pants/m-denim-138-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC2406_bc86a29d-526a-43a2-b2f5-a62fdaa1af84_533x.jpg?v=1793782450&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC2404_9705daf8-c039-4cf6-9627-f474257306d6_533x.jpg?v=1793782451&width=650"
     ]
   },
   {
@@ -1558,20 +1040,13 @@
     "name": "Relaxed Fit Fashion Trousers · Mineral Grey",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 1995.0,
+    "price": 1995,
     "description": "Relaxed Fit Fashion Trousers in mineral grey. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-fashion-trouser-40",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-fashion-trouser-40-1.webp",
       "/assets/products/pants/m-fashion-trouser-40-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC05879_b44e2c93-88b2-46df-9732-e4d84ceb2c08_533x.jpg?v=1793268166&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC05870_9fef89b7-a0a0-4c61-958e-b8a9ba78827c_533x.jpg?v=1793268166&width=650"
     ]
   },
   {
@@ -1579,20 +1054,13 @@
     "name": "Slim Fit Blue Jeans · Oxford Blue",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 2495.0,
+    "price": 2495,
     "description": "Slim Fit Blue Jeans in oxford blue. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-denim-137",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-denim-137-1.webp",
       "/assets/products/pants/m-denim-137-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC1310_1d07eea0-f232-450e-a9c3-0d95c0337e77_533x.jpg?v=1793448380&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC1309_5c34018d-f92e-4563-a591-6d678f9d47f2_533x.jpg?v=1793448380&width=650"
     ]
   },
   {
@@ -1600,20 +1068,13 @@
     "name": "Baggy Fit Black Jeans · Charcoal",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 2895.0,
+    "price": 2895,
     "description": "Baggy Fit Black Jeans in charcoal. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-denim-136",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-denim-136-1.webp",
       "/assets/products/pants/m-denim-136-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC1691_aa9cc4af-b1f2-4407-bd68-bc9ac67227e4_533x.jpg?v=1793447377&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC1693_36a28f20-0298-4227-80aa-f87f31384f1e_533x.jpg?v=1793447377&width=650"
     ]
   },
   {
@@ -1621,20 +1082,13 @@
     "name": "Straight Fit Blue Jeans · Light Blue",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 2695.0,
+    "price": 2695,
     "description": "Straight Fit Blue Jeans in light blue. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-denim-135",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-denim-135-1.webp",
       "/assets/products/pants/m-denim-135-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC2426_7ab2f415-c369-424d-8671-4080bfba3db0_533x.jpg?v=1793787008&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC2423_533x.jpg?v=1793787008&width=650"
     ]
   },
   {
@@ -1642,20 +1096,13 @@
     "name": "Relaxed fit Fashion Trousers · White",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 1995.0,
+    "price": 1995,
     "description": "Relaxed fit Fashion Trousers in white. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-fashion-trouser-39",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-fashion-trouser-39-1.webp",
       "/assets/products/pants/m-fashion-trouser-39-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC05844_9836558e-fd03-47d4-8d73-e0c7e3565761_533x.jpg?v=1793017250&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC05836_a99ad3b0-d1c6-437f-825d-7c964309f089_533x.jpg?v=1793017250&width=650"
     ]
   },
   {
@@ -1663,20 +1110,13 @@
     "name": "Relaxed fit Fashion Trousers · Dark Brown",
     "brand": "YELLOW",
     "category": "pants",
-    "price": 1995.0,
+    "price": 1995,
     "description": "Relaxed fit Fashion Trousers in dark brown. The gallery shows the leg shape and fabric from two angles.",
-    "source": "https://www.yellowclothing.net/products/m-fashion-trouser-38",
-    "sourceLabel": "YELLOW",
-    "priceNote": "Listed base price in BDT. The retailer lists VAT separately.",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/pants/m-fashion-trouser-38-1.webp",
       "/assets/products/pants/m-fashion-trouser-38-2.webp"
-    ],
-    "imageSources": [
-      "https://www.yellowclothing.net/cdn/shop/files/DSC05856_9be7eb98-6d2e-4e4d-9613-2ff043f986d3_533x.jpg?v=1793017433&width=650",
-      "https://www.yellowclothing.net/cdn/shop/files/DSC05852_a44303b0-8b4b-4178-a9b6-c9b1e7e0ce6c_533x.jpg?v=1793017433&width=650"
     ]
   },
   {
@@ -1686,18 +1126,11 @@
     "category": "perfumes",
     "price": 25923,
     "description": "A woody aromatic eau de parfum with citrus freshness, dry cedar and sandalwood. 100 mL bottle.",
-    "source": "https://perfumebazar-bd.com/product/bleu-de-chanel-pour-homme-edp-100ml-for-men/",
-    "sourceLabel": "Perfume Bazar BD",
-    "priceNote": "",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/perfumes/bleu-de-chanel-pour-homme-edp-100ml-for-men-1.webp",
       "/assets/products/perfumes/bleu-de-chanel-pour-homme-edp-100ml-for-men-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumebazar-bd.com/wp-content/uploads/2026/02/1120.png",
-      "https://i.makeupshop.nl/o/oe/oek1w0dpxi47.jpg"
     ]
   },
   {
@@ -1707,18 +1140,11 @@
     "category": "perfumes",
     "price": 18886,
     "description": "A warm aromatic eau de parfum balancing bergamot with spice, amber and vanilla. 100 mL bottle.",
-    "source": "https://perfumebazar-bd.com/product/dior-sauvage-edp-100ml-for-men/",
-    "sourceLabel": "Perfume Bazar BD",
-    "priceNote": "",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/perfumes/dior-sauvage-edp-100ml-for-men-1.webp",
       "/assets/products/perfumes/dior-sauvage-edp-100ml-for-men-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumebazar-bd.com/wp-content/uploads/2026/02/1136.jpg",
-      "https://luxina.online/cdn/shop/files/ChristianDiorSauvage2_1800x1800_2767191d-d110-4188-b448-a9ef9ad8238c_112_-_Copy.webp?v=1732889452"
     ]
   },
   {
@@ -1728,18 +1154,11 @@
     "category": "perfumes",
     "price": 22500,
     "description": "An aldehydic floral eau de parfum with rose, jasmine and a warm vanilla finish. 100 mL bottle.",
-    "source": "https://perfumebazar-bd.com/product/chanel-n5-edp-100ml-for-women/",
-    "sourceLabel": "Perfume Bazar BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/perfumes/chanel-n5-edp-100ml-for-women-1.webp",
       "/assets/products/perfumes/chanel-n5-edp-100ml-for-women-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumebazar-bd.com/wp-content/uploads/2026/03/1284.jpg",
-      "https://buyperfumeinbangladesh.files.wordpress.com/2017/01/chanel-no-5-perfume-100ml-edp-for-women.jpg"
     ]
   },
   {
@@ -1749,18 +1168,11 @@
     "category": "perfumes",
     "price": 22500,
     "description": "An amber floral eau de parfum with bright orange, rose and patchouli. 100 mL bottle.",
-    "source": "https://perfumebazar-bd.com/product/chanel-coco-mademoiselle-edp-100ml-for-wome/",
-    "sourceLabel": "Perfume Bazar BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/perfumes/chanel-coco-mademoiselle-edp-100ml-for-wome-1.webp",
       "/assets/products/perfumes/chanel-coco-mademoiselle-edp-100ml-for-wome-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumebazar-bd.com/wp-content/uploads/2026/03/609a728b-1ee6-47b0-aafd-a93c6ad30aa6.png",
-      "https://img.vivantiscdn.net/photos/-/p/_orig/CA/chanel-coco-mademoiselle-edp_14083563100923.jpg"
     ]
   },
   {
@@ -1770,18 +1182,11 @@
     "category": "perfumes",
     "price": 19500,
     "description": "A gourmand eau de parfum with coffee, white flowers and vanilla. 90 mL bottle.",
-    "source": "https://perfumebazar-bd.com/product/ysl-black-opium-edp-90ml-for-women/",
-    "sourceLabel": "Perfume Bazar BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/perfumes/ysl-black-opium-edp-90ml-for-women-1.webp",
       "/assets/products/perfumes/ysl-black-opium-edp-90ml-for-women-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumebazar-bd.com/wp-content/uploads/2026/03/1298.jpg",
-      "https://media.falabella.com/falabellaCL/4397585_2/w%3D1500%2Ch%3D1500%2Cfit%3Dcover"
     ]
   },
   {
@@ -1791,18 +1196,11 @@
     "category": "perfumes",
     "price": 17000,
     "description": "An eau de parfum pairing lavender with orange blossom and vanilla. 90 mL bottle.",
-    "source": "https://perfumebazar-bd.com/product/ysl-libre-edp-90ml-for-women/",
-    "sourceLabel": "Perfume Bazar BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/perfumes/ysl-libre-edp-90ml-for-women-1.webp",
       "/assets/products/perfumes/ysl-libre-edp-90ml-for-women-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumebazar-bd.com/wp-content/uploads/2026/03/1366.png",
-      "https://tdc0tj.vtexassets.com/arquivos/ids/180379/3614272648425-Perfume-Feminino-Yves-Saint-Laurent-Libre-Eau-de-Parfum-90ml--2-.jpg?v=638194304545530000"
     ]
   },
   {
@@ -1812,18 +1210,11 @@
     "category": "perfumes",
     "price": 15300,
     "description": "An amber floral eau de parfum with tuberose, jasmine and roasted tonka. 80 mL bottle.",
-    "source": "https://perfumebazar-bd.com/product/carolina-herrera-good-girl-edp-80ml-for-women/",
-    "sourceLabel": "Perfume Bazar BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/perfumes/carolina-herrera-good-girl-edp-80ml-for-women-1.webp",
       "/assets/products/perfumes/carolina-herrera-good-girl-edp-80ml-for-women-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumebazar-bd.com/wp-content/uploads/2026/02/1128.png",
-      "https://www.chemistwarehouse.ae/cdn/shop/files/CarolinaHerreraGoodGirl_W_EDP80ml-1.jpg?v=1757338893&width=660"
     ]
   },
   {
@@ -1833,18 +1224,11 @@
     "category": "perfumes",
     "price": 43000,
     "description": "A fruity woody eau de parfum with pineapple, bergamot and a birch-led base. 100 mL bottle.",
-    "source": "https://perfumehousebd.com/shop/creed-aventus-edp-100ml-for-men/",
-    "sourceLabel": "Perfume House Bangladesh",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/perfumes/creed-aventus-edp-100ml-for-men-1.webp",
       "/assets/products/perfumes/creed-aventus-edp-100ml-for-men-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumehousebd.com/wp-content/uploads/2025/03/CREED-AVENTUS-EDP-100ML-FOR-MEN-1.png",
-      "https://perfumehousebd.com/wp-content/uploads/2025/03/CREED-AVENTUS-EDP-100ML-FOR-MEN.png"
     ]
   },
   {
@@ -1854,18 +1238,11 @@
     "category": "perfumes",
     "price": 18800,
     "description": "A floral eau de parfum combining ylang-ylang, rose and jasmine. 100 mL bottle.",
-    "source": "https://perfumehousebd.com/shop/christian-dior-jadore-women-edp-100ml/",
-    "sourceLabel": "Perfume House Bangladesh",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/perfumes/christian-dior-jadore-women-edp-100ml-1.webp",
       "/assets/products/perfumes/christian-dior-jadore-women-edp-100ml-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumehousebd.com/wp-content/uploads/2021/12/64.png",
-      "https://perfumehousebd.com/wp-content/uploads/2021/12/68-1.png"
     ]
   },
   {
@@ -1875,18 +1252,11 @@
     "category": "perfumes",
     "price": 11500,
     "description": "A light, fresh eau de toilette with citrus, marine notes and woods. 100 mL bottle.",
-    "source": "https://perfumehousebd.com/shop/giorgio-armani-acqua-di-gio-edt-100-ml-for-men/",
-    "sourceLabel": "Perfume House Bangladesh",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/perfumes/giorgio-armani-acqua-di-gio-edt-100-ml-for-men-1.webp",
       "/assets/products/perfumes/giorgio-armani-acqua-di-gio-edt-100-ml-for-men-2.webp"
-    ],
-    "imageSources": [
-      "https://perfumehousebd.com/wp-content/uploads/2022/01/Gallary-Photos-500-x-500-px23.png",
-      "https://perfumehousebd.com/wp-content/uploads/2022/01/105.png"
     ]
   },
   {
@@ -1896,18 +1266,11 @@
     "category": "watches",
     "price": 830250,
     "description": "A 36 mm Oystersteel automatic wristwatch with a pistachio dial, Oyster bracelet and Rolex calibre 3230.",
-    "source": "https://www.rolex.com/watches/oyster-perpetual/m126000-0011",
-    "sourceLabel": "Rolex MSRP",
-    "priceNote": "BDT estimate from the official US MSRP of USD 6,750 at an illustrative rate of ৳123 per USD. Local prices may differ.",
     "featured": true,
     "archived": false,
     "images": [
       "/assets/products/watches/7825-1.webp",
       "/assets/products/watches/7825-2.webp"
-    ],
-    "imageSources": [
-      "https://ermitagejewelers.nyc3.cdn.digitaloceanspaces.com/115833/conversions/Rolex-Oyster-Perpetual-126000-7825-optimized.jpg?v=1788954754",
-      "https://ermitagejewelers.nyc3.cdn.digitaloceanspaces.com/115834/conversions/Rolex-Oyster-Perpetual-126000-7825-optimized.jpg?v=1788901676"
     ]
   },
   {
@@ -1915,20 +1278,13 @@
     "category": "watches",
     "name": "Fastrack 38051SP01",
     "brand": "Fastrack",
-    "price": 4000.0,
+    "price": 4000,
     "description": "Fastrack 38051SP01. See the two gallery views for the dial, strap and case.",
-    "source": "https://www.skwatchbd.com/product/38051SP01",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/38051sp01-1.webp",
       "/assets/products/watches/38051sp01-2.webp"
-    ],
-    "imageSources": [
-      "https://www.skwatchbd.com/storage/product/images/xh5EzkBHv3mV7sZbCoo01ICa9PxxZ2yEXYVdSVCT.webp",
-      "https://www.skwatchbd.com/storage/product/images/dH0NcAy0v3r9HlVjnHX5CD8i7QYQcHYhQnpjvCJW.webp"
     ]
   },
   {
@@ -1936,20 +1292,13 @@
     "category": "watches",
     "name": "Fastrack 38160SL01",
     "brand": "Fastrack",
-    "price": 4100.0,
+    "price": 4100,
     "description": "Fastrack 38160SL01. See the two gallery views for the dial, strap and case.",
-    "source": "https://www.skwatchbd.com/product/38160SL01",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/38160sl01-1.webp",
       "/assets/products/watches/38160sl01-2.webp"
-    ],
-    "imageSources": [
-      "https://www.skwatchbd.com/storage/product/images/uioLRbSUK2JBkAnK9hV42nHD8qUfoP8JFCZB1sBb.jpg",
-      "https://www.skwatchbd.com/storage/product/images/K9W7j2PoUzeP9eewl1aYVUKNf5zJxPxqc67zI4A0.jpg"
     ]
   },
   {
@@ -1957,20 +1306,13 @@
     "category": "watches",
     "name": "Naviforce NF 8052 Chronograph Silicone Strep - Black",
     "brand": "Naviforce",
-    "price": 2250.0,
+    "price": 2250,
     "description": "Naviforce NF 8052 Chronograph Silicone Strep - Black. See the two gallery views for the dial, strap and case.",
-    "source": "https://www.skwatchbd.com/product/naviforce8052b",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/naviforce8052b-1.webp",
       "/assets/products/watches/naviforce8052b-2.webp"
-    ],
-    "imageSources": [
-      "https://www.skwatchbd.com/storage/product/images/Yk9Qh2d54o1lDZn2e64PpQZYbXlXSqdpxB2FDMKX.jpg",
-      "https://www.skwatchbd.com/storage/product/images/nESFaAUOmsQoT1rS5fR9p0ALxKkoNoHC4efB539Q.jpg"
     ]
   },
   {
@@ -1978,20 +1320,13 @@
     "category": "watches",
     "name": "Titan 2702WM02 Ladies watch",
     "brand": "Titan",
-    "price": 6000.0,
+    "price": 6000,
     "description": "Titan 2702WM02 Ladies watch. See the two gallery views for the dial, strap and case.",
-    "source": "https://skwatchbd.com/product/2702WM02",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/2702wm02-1.webp",
       "/assets/products/watches/2702wm02-2.webp"
-    ],
-    "imageSources": [
-      "https://skwatchbd.com/storage/product/images/jDfAdxnc5k3URMIx5ESusUg2MkJmLIJHkCyi3B6e.jpg",
-      "https://skwatchbd.com/storage/product/images/fIFPe88weBp6agQiy1yqgj6lG5YqfE13dRkjJcxo.jpg"
     ]
   },
   {
@@ -1999,20 +1334,13 @@
     "category": "watches",
     "name": "Titan 2598SM06 Ladies watch",
     "brand": "Titan",
-    "price": 4800.0,
+    "price": 4800,
     "description": "Titan 2598SM06 Ladies watch. See the two gallery views for the dial, strap and case.",
-    "source": "https://skwatchbd.com/product/2598SM06",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/2598sm06-1.webp",
       "/assets/products/watches/2598sm06-2.webp"
-    ],
-    "imageSources": [
-      "https://skwatchbd.com/storage/product/images/3nDJP2K25tJn9ykuS77gwlQdeq7WJZIXcwCphAND.jpg",
-      "https://skwatchbd.com/storage/product/images/07KTkwgPbtQGppixzz18JnFD5sUHhzfRDGgtkIUo.jpg"
     ]
   },
   {
@@ -2020,20 +1348,14 @@
     "category": "watches",
     "name": "Titan 1885SL02 Watch",
     "brand": "Titan",
-    "price": 8500.0,
+    "category": "watches",
+    "price": 8500,
     "description": "Titan 1885SL02 Watch. See the two gallery views for the dial, strap and case.",
-    "source": "https://skwatchbd.com/product/1885SL02",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/1885sl02-1.webp",
       "/assets/products/watches/1885sl02-2.webp"
-    ],
-    "imageSources": [
-      "https://skwatchbd.com/storage/product/images/jqjXXm90J1jawXPq6rePiFa1L1uRBesYNA6SmEKk.jpg",
-      "https://skwatchbd.com/storage/product/images/8X9LfgDE8ycWXeKrg0M7SILBYdEUsLRGcWdtlR4Z.jpg"
     ]
   },
   {
@@ -2041,20 +1363,13 @@
     "category": "watches",
     "name": "Titan 1806SM02 Watch",
     "brand": "Titan",
-    "price": 7500.0,
+    "price": 7500,
     "description": "Titan 1806SM02 Watch. See the two gallery views for the dial, strap and case.",
-    "source": "https://skwatchbd.com/product/1806SM02",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/1806sm02-1.webp",
       "/assets/products/watches/1806sm02-2.webp"
-    ],
-    "imageSources": [
-      "https://skwatchbd.com/storage/product/images/xqpZFrWeNLYG1mRlB9W6kKzDhKCSrXsq7mC0QkDE.jpg",
-      "https://skwatchbd.com/storage/product/images/Wj2SM9G0SsjfeKQCZs1EJFms7Geq6l5PZ2Z1YCzK.jpg"
     ]
   },
   {
@@ -2062,20 +1377,13 @@
     "category": "watches",
     "name": "Titan 1770SM02 Watch",
     "brand": "Titan",
-    "price": 8000.0,
+    "price": 8000,
     "description": "Titan 1770SM02 Watch. See the two gallery views for the dial, strap and case.",
-    "source": "https://skwatchbd.com/product/1770SM02",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/1770sm02-1.webp",
       "/assets/products/watches/1770sm02-2.webp"
-    ],
-    "imageSources": [
-      "https://skwatchbd.com/storage/product/images/aI3MLCPww63iVs6EIpHnFkADL9YjvZL7j5VNnHTb.jpg",
-      "https://skwatchbd.com/storage/product/images/mxKa1kKJVdpZa8KNKlIzvEJfFCJJjzFJtA8Uwe1q.jpg"
     ]
   },
   {
@@ -2083,20 +1391,13 @@
     "category": "watches",
     "name": "Titan 1767SM03",
     "brand": "Titan",
-    "price": 9000.0,
+    "price": 9000,
     "description": "Titan 1767SM03. See the two gallery views for the dial, strap and case.",
-    "source": "https://skwatchbd.com/product/1767SM03",
-    "sourceLabel": "SK Watch BD",
-    "priceNote": "",
     "featured": false,
     "archived": false,
     "images": [
       "/assets/products/watches/1767sm03-1.webp",
       "/assets/products/watches/1767sm03-2.webp"
-    ],
-    "imageSources": [
-      "https://skwatchbd.com/storage/product/images/pxI78f2OZBZYvNUla5BVaW9H6IhhDK8Ve4Zssi8Z.jpg",
-      "https://skwatchbd.com/storage/product/images/pU93vFseyyODyP2hQ8bVUnms3WLrxiwWpcuiNbvH.jpg"
     ]
   }
 ]
