@@ -47,8 +47,6 @@ Use **Sign in** to choose any of these accounts or enter the credentials manuall
 - **Products** lets the admin add products, upload photos or paste image URLs, edit prices and descriptions, and archive products. Set stock to In stock, Limited stock or Not available. Existing products default to In stock. Unavailable products remain visible with a red badge and cannot be ordered.
 - **Contact settings** accepts the shop’s Facebook URL, phone number and location name or address. The phone number powers the click-to-call and WhatsApp links. Google Maps uses the name or address by default. You can enter decimal latitude and longitude to point to a specific spot.
 
-## Catalog sources
-
-The seed catalog lists each retailer’s reference price and photo sources in `server/products.json`. Prices were collected on 25 November 2026 and remain fixed in the demo until changed by an admin. The Rolex price is a BDT estimate based on the manufacturer’s US MSRP. The 10 fragrances are a curated selection of international releases.
+## Demo checkout
 
 The login and bKash, Nagad and card checkout are simulations. Use the provided profiles and sample addresses. Approving a simulated payment records an order, while declining it preserves the cart.
